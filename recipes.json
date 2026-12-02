@@ -233,6 +233,194 @@
       }
      ],
      "comingSoon": false
+    },
+    {
+     "title": "Apple Cinnamon Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1½ cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp ground cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1–2 apples (peeled, cored, chopped)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 400°F for 20–25 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes 6 large muffins.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Carrot Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ground nutmeg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup canola oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups grated carrots",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix the flour, cinnamon, baking powder, baking soda, salt and nutmeg together.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In another bowl, mix the vanilla, eggs, brown sugar, oil and carrots.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Combine the two mixtures.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 15–20 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Waffles",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp cinnamon",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -623,6 +811,57 @@
       {
        "t": "ing",
        "x": "Salt & pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Lime Crema Sauce",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "3 tsp fat-free plain Greek yogourt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp mayo",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup cilantro, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ lime, squeezed",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt, to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Paprika, to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic paste, to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Bomba, to taste",
        "l": 0
       }
      ],
@@ -1039,6 +1278,57 @@
       {
        "t": "ing",
        "x": "Sesame oil",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Salmon Teriyaki",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Teriyaki sauce:",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp teriyaki sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp hoisin sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp soy sauce (tamari)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp white vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp sesame oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup brown sugar (note: “I used only 2 tsp brown sugar”)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 garlic cloves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp ginger, grated",
        "l": 0
       }
      ],
@@ -3165,6 +3455,148 @@
      "title": "Nihari",
      "blocks": [],
      "comingSoon": true
+    },
+    {
+     "title": "Chickpeas",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chickpeas (1 can equivalent)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 flakes garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp coriander (ground)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp cumin (ground)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp turmeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp chili powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp tamarind paste (diluted in hot water)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Fresh coriander",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp yogourt",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Heat oil and fry the chopped onions.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the chopped garlic and fry about 2 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the chickpeas and spices, and cook on medium heat.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the tamarind paste diluted in ¼ cup water. Cook for a few minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the yogourt.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add fresh coriander (this is a must). Bon appétit!",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Palau",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup rice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vegetables",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 soup cube (chicken or vegetable)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Chop the onion and fry in oil until soft.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the vegetables and fry for a minute.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the rice and the soup cube dissolved in the water.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Stir and fry until the water reduces a little.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cover and bake in the oven for 20 minutes at 350°F.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -3219,9 +3651,95 @@
      "comingSoon": true
     },
     {
-     "title": "Risotto",
-     "blocks": [],
-     "comingSoon": true
+     "title": "Mushroom Risotto",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "5¼ cups chicken broth",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 lb portobello mushrooms",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 lb white mushrooms",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 medium shallots",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cup arborio rice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup dry white wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tbsp butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp chives",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup parmesan",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "(Total mushrooms = 4 cups)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry the mushrooms in olive oil and set aside.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add oil and the rice – fry 3 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add ½ cup wine + ½ cup broth.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Continue to add broth slowly. Cook 20 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Remove from heat and add the chives, butter, cheese and mushrooms.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Serve immediately.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     },
     {
      "title": "Egg Salad",
@@ -3386,6 +3904,143 @@
       {
        "t": "step",
        "x": "Bake at 450°F for 25 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Onion Soup",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ cup unsalted butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 cups onions (sliced)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 cups beef broth",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp dry sherry (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp dried thyme",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 pinch salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 pinch pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 slices French bread",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 slices provolone",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 slices Swiss cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup grated parmesan",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Melt the butter with the olive oil.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the onions and stir until tender and translucent. Do not brown.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the beef broth, sherry and thyme. Season with salt & pepper.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Simmer 30 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat the oven broiler.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Ladle soup into bowls and place 1 slice of bread on top. Layer provolone, Swiss and 1 tbsp parmesan.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Broil until the cheese bubbles (2–3 minutes).",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Errol’s Bomba",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2–2½ cups Thai red chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp garlic paste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt",
        "l": 0
       }
      ],
@@ -3938,6 +4593,382 @@
       {
        "t": "step",
        "x": "Let set. Cut into squares.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Nutella Nutella Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "360 g (1⅓ cup) Nutella",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "300 g (10.2 oz / 1¼ cup) flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp orange zest",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tbsp amaretto",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Beat the eggs, Nutella, amaretto and orange zest until fluffy.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Use the dough paddle to mix in the flour.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Make balls, imprint a hole and add Nutella.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 8 minutes on the middle rack. Makes 30 cookies.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Cinnamon Coffee Cake",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs (beaten)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sour cream or yogourt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Topping: ¼ cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Topping: ½ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Topping: 1 tbsp butter",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix all the cake ingredients.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Pour half the batter into a baking dish and sprinkle with lots of cinnamon.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Pour the rest of the batter over the cinnamon.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Topping: crumble the flour, brown sugar and butter together and sprinkle over the cake.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 375°F for 40 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Carrot Cake",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¾ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp butter (softened)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp ground cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cup grated carrot",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup walnuts",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup pecans",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Ricotta Cheese Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups white sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups ricotta cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp vanilla or almond extract",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp salt (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Icing (optional): 1½ cup confectioners sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Icing (optional): 3 tbsp milk",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix the sugar and butter at high speed until light and fluffy.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the ricotta, vanilla or almond extract and eggs, and beat at medium speed.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the flour and baking powder until a dough forms.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake level tablespoons at 350°F for 8 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Lemon Cake",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "6 oz milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "6 oz oil (grapeseed/canola)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp lemon extract",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F in a Bundt pan for 50–55 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Tarta de Santiago (Almond Cake)",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups almond flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp icing sugar (for topping)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp almond extract",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat oven to 350°F. Line an 8\" round pan with parchment paper.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Whisk the eggs in a bowl and add the sugar. Mix until lighter in colour. Add the almond extract.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the almond flour and cinnamon.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Pour into the pan and bake 25–30 minutes.",
        "l": 0
       }
      ],
