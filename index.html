@@ -113,6 +113,13 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
 .pick .rc{grid-column:auto}
 @media(max-width:760px){.welcome{grid-template-columns:minmax(0,1fr)}}
 .hint{font-size:14px;color:var(--mute);margin:-8px 0 18px}
+.glist{columns:2 320px;column-gap:28px}
+.gaisle{break-inside:avoid;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px 8px;margin-bottom:18px}
+.gaisle h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
+.gaisle .uses{float:right;font-size:13px;color:var(--mute);margin-left:10px}
+.gfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--mute);font-size:14px;margin:6px 0 40px}
+.gfoot button{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--gold);background:var(--card);color:var(--ink);cursor:pointer}
+.gfoot button:hover{background:var(--gold);color:#2a1a1c}
 footer{border-top:6px solid var(--red);background:var(--card);padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom));color:var(--mute);font-size:15px}
 footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(max-width:700px){.rb{grid-template-columns:minmax(0,1fr)}}
@@ -181,6 +188,110 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     'Christmas': { lbl: 'Holiday menu', peek: 'The Christmas spread & Christmas Day menu', sub: 'The family Christmas spread and the Christmas Day menu' }
   };
   const isNote = s => !!NOTES[s.name];
+  // Most-used ingredients for the grocery run: counted across every recipe, grouped by aisle
+  const AISLES = ['Produce', 'Meat & Seafood', 'Dairy & Eggs', 'Baking', 'Spices & Seasonings', 'Oils, Sauces & Pantry'];
+  const NUM = '^[\\d\\s½¼¾⅓⅔⅛.\\/–-]*';
+  const STAPLES = [
+    ['Garlic', 0, /garlic/, /garlic powder/],
+    ['Onions', 0, /\bonions?\b/, /onion powder|green onion|flakes of onion|granulated onion/],
+    ['Ginger', 0, /ginger/],
+    ['Fresh coriander / cilantro', 0, /cilantro|cor+iander/, new RegExp('powder|ground|' + NUM + 'tsp cor+iander$')],
+    ['Tomatoes', 0, /\btomato(e?s)?\b/, /tomato paste|crushed tomato|diced tomato|canned tomato|can tomato|peeled tomato/],
+    ['Lemons', 0, /\blemon\b/, /lemon extract/],
+    ['Green onions / chives', 0, /green onion|chives|green part of shallot/],
+    ['Shallots', 0, /shallot/, /green part of shallot/],
+    ['Green chilies', 0, /green chil|small chil+ies|thai red chil/],
+    ['Parsley', 0, /parsley/],
+    ['Spinach', 0, /spinach/],
+    ['Carrots', 0, /carrot/],
+    ['Avocado', 0, /avocado/, /avocado oil/],
+    ['Mushrooms', 0, /mushroom/],
+    ['Mint', 0, /\bmint\b/],
+    ['Basil', 0, /basil/],
+    ['Limes', 0, /\blimes?\b/],
+    ['Cucumber', 0, /cucumber/],
+    ['Mango', 0, /\bmango\b/, /mango powder/],
+    ['Bananas', 0, /banana/],
+    ['Apples', 0, /\bapples?\b/],
+    ['Blueberries', 0, /blueberr/],
+    ['Chicken', 1, /chicken/, /chicken (broth|boul+ion|bouillon|stock|or veg)|soup cube/],
+    ['Ground beef / mince', 1, /ground (beef|meat|lamb)|minced? meat|beef\/|veal\/beef/],
+    ['Pork / sausage', 1, /pork|sausage|prosciutto/],
+    ['Shrimp', 1, /shrimp/],
+    ['Salmon / fish', 1, /salmon|\bfish\b/, /fish oil/],
+    ['Eggs', 2, /\beggs?\b|egg yolks|egg whites/],
+    ['Butter / margarine', 2, /butter|margarine|becel/, /peanut butter|buttermilk|buttered/],
+    ['Milk', 2, /\bmilk\b/, /condensed/],
+    ['Parmesan', 2, /parm/],
+    ['Yogourt', 2, /yog/],
+    ['Cream cheese', 2, /cream cheese/],
+    ['Cream (whipping / 35%)', 2, /\bcream\b/, /cream cheese|sour cream|ice cream/],
+    ['Sour cream', 2, /sour cream/],
+    ['Flour', 3, /flour/, /almond flour/],
+    ['Sugar', 3, /\bsugar\b/, /(brown|icing|confectioners) sugar/],
+    ['Brown sugar', 3, /brown sugar/],
+    ['Vanilla', 3, /vanilla/],
+    ['Baking powder', 3, /baking powder/],
+    ['Baking soda', 3, /baking soda/],
+    ['Nuts (walnuts, almonds, pecans)', 3, /walnut|pecan|pine nuts|chopped nuts|\balmonds\b/],
+    ['Chocolate chips', 3, /chocolate chips/],
+    ['Almond extract', 3, /almond (extract|essence)/],
+    ['Breadcrumbs / panko', 3, /bread ?crumb|panko/],
+    ['Oats', 3, /\boats\b|oat bran/],
+    ['Honey', 3, /honey/, /honey ?crisp/],
+    ['Icing sugar', 3, /icing sugar|confectioners/],
+    ['Almond flour', 3, /almond flour/],
+    ['Marshmallows', 3, /marshmallow/],
+    ['Cornstarch', 3, /cornstarch/],
+    ['Salt', 4, /\bsalt\b/],
+    ['Black pepper', 4, /\bpepper\b|peppercorn/, /(cayenne|white|red) pepper|pepper flakes/],
+    ['Paprika', 4, /paprika/],
+    ['Cumin / jeera', 4, /cum+in|\bjeera\b/, /jeera meera/],
+    ['Chili powder', 4, new RegExp('chil+i(e)? powder|' + NUM + '(tsp|tbsp|pinch)?\\s*chil+i$')],
+    ['Garlic powder', 4, /garlic powder/],
+    ['Onion powder', 4, /onion powder|granulated onion|flakes of onion/],
+    ['Oregano', 4, /oregano/],
+    ['Cinnamon', 4, /cinnamon/],
+    ['Turmeric', 4, /turmeric|tumeric/],
+    ['Italian seasoning', 4, /italian (seasoning|spice)|italiano/],
+    ['Garam masala', 4, /garam masala/],
+    ['Chili flakes', 4, /chil+i flake|pepper flakes|crushed chili/],
+    ['Saffron', 4, /saf+ron/],
+    ['Ground coriander', 4, new RegExp('coriander powder|coriander \\(ground\\)|ground coriander|' + NUM + 'tsp cor+iander$')],
+    ['Cayenne', 4, /cayenne/],
+    ['Thyme', 4, /thyme/],
+    ['Olive oil', 5, /olive oil/],
+    ['Vegetable / canola oil', 5, /\boil\b|canola/, /(olive|sesame|avocado|coconut|fish) oil/],
+    ['Vinegar', 5, /vinegar/],
+    ['Broth / stock', 5, /broth|\bstock\b|boul+ion|bouillon|soup cube/],
+    ['Dijon mustard', 5, /dijon/],
+    ['Wine', 5, /\bwine\b/, /wine vinegar/],
+    ['Soy sauce', 5, /\bsoy\b/],
+    ['Canned tomatoes', 5, /crushed tomato|diced tomato|canned tomato|can tomato|peeled tomato/],
+    ['Mayo', 5, /\bmayo|miracle whip/],
+    ['Sesame oil', 5, /sesame oil/],
+    ["Errol's Bomba", 5, /bomba/],
+    ['Pasta / noodles', 5, /pasta|penne|noodles|orzo/],
+    ['Tomato paste', 5, /tomato paste/],
+    ['Worcestershire', 5, /worcestershire/],
+    ['Rice', 5, /\brice\b/, /rice vinegar|rice seasoning|rice krispies/],
+    ['Oyster sauce', 5, /\boyster\b/, /oysters/],
+    ['Teriyaki sauce', 5, /teriyaki/],
+    ['Hoisin sauce', 5, /hoisin/],
+    ['Tamarind paste', 5, /tamarind/]
+  ];
+  const MIN_USES = 3;
+  let staplesCache = null;
+  const staples = () => {
+    if (staplesCache) return staplesCache;
+    const hits = STAPLES.map(() => []);
+    data.sections.filter(s => !isNote(s)).forEach(s => s.recipes.forEach(r => {
+      const lines = r.blocks.filter(b => b.t === 'ing').map(b => b.x.toLowerCase().replace(/[’‘]/g, "'").trim());
+      STAPLES.forEach(([, , rx, no], i) => { if (lines.some(x => rx.test(x) && !(no && no.test(x)))) hits[i].push(r.title); });
+    }));
+    staplesCache = STAPLES.map(([name, a], i) => ({ name, aisle: AISLES[a], recipes: hits[i] })).filter(s => s.recipes.length >= MIN_USES);
+    return staplesCache;
+  };
   const notePeek = s => NOTES[s.name].peek || s.recipes.flatMap(r => r.blocks.filter(b => b.t === 'ing').map(b => b.x)).slice(0, 3).join(' · ');
 
   const hl = (text, q) => {
@@ -222,7 +333,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r, note)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
 
   const renderTabs = active => {
-    $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a>` + data.sections.map(s => {
+    $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a><a class="tab" href="#ingredients" aria-current="${active === 'ingredients'}">🛒 Ingredients</a>` + data.sections.map(s => {
       const id = slug(s.name), live = s.recipes.filter(r => !r.comingSoon).length;
       return `<a class="tab" href="#${id}" aria-current="${id === active}">${esc(s.icon)} ${esc(s.name)} <small>${isNote(s) ? '' : live}</small></a>`;
     }).join('');
@@ -265,6 +376,8 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       </section>
       <div class="shead"><h2>Browse the cookbook</h2><p>Pick a section to see its recipes</p></div>
       <div class="tiles">${tiles}</div>
+      <div class="shead"><h2>Grocery run</h2><p>The ingredients our recipes use most, by aisle</p></div>
+      <div class="tiles"><a class="tile" href="#ingredients"><span class="ti">🛒</span><span class="tt"><b>Ingredients</b><small>${staples().length} staples by aisle</small><em>${esc(staples().slice().sort((a, b) => b.recipes.length - a.recipes.length).slice(0, 4).map(s => s.name).join(' · '))}</em></span></a></div>
       ${noteTiles ? `<div class="shead"><h2>Meal planning notes</h2><p>Go-to lists for lunches, busy nights and the holidays</p></div><div class="tiles">${noteTiles}</div>` : ''}
       <section class="pick">
         <div class="pk-head"><h2>Not sure what to make?</h2><button type="button" id="again">Show me another</button></div>
@@ -274,6 +387,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
 
   const showSection = () => {
     const id = location.hash.slice(1);
+    if (id === 'ingredients') return showIngredients();
     const s = data.sections.find(x => slug(x.name) === id);
     if (!s) return showHome();
     renderTabs(slug(s.name));
@@ -281,6 +395,18 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     const note = isNote(s);
     const sub = note ? NOTES[s.name].sub : `${live} recipe${live === 1 ? '' : 's'}${soon ? ` · ${soon} coming soon` : ''}`;
     $('#main').innerHTML = `<div class="shead"><h2>${esc(s.icon)} ${esc(s.name)}</h2><p>${sub}</p></div>${note ? '' : '<p class="hint">Tap a recipe to open it.</p>'}<div class="grid">${s.recipes.map(r => card(r, '', note || s.recipes.length === 1, note)).join('')}</div>`;
+  };
+
+  const CHECK_KEY = 'castelino-grocery-checks';
+  const loadChecks = () => { try { return new Set(JSON.parse(localStorage.getItem(CHECK_KEY) || '[]')); } catch (e) { return new Set(); } };
+  const saveChecks = set => { try { localStorage.setItem(CHECK_KEY, JSON.stringify([...set])); } catch (e) {} };
+  const showIngredients = () => {
+    renderTabs('ingredients');
+    const list = staples(), checks = loadChecks();
+    const groups = AISLES.map(a => ({ a, items: list.filter(s => s.aisle === a).sort((x, y) => y.recipes.length - x.recipes.length) })).filter(g => g.items.length);
+    $('#main').innerHTML = `<div class="shead"><h2>🛒 Ingredients</h2><p>What our recipes use most, by aisle. Tap an item to check it off.</p></div>` +
+      `<div class="glist">${groups.map(g => `<section class="gaisle"><h3>${esc(g.a)}</h3><ul class="ing">${g.items.map(s => `<li data-staple="${esc(s.name)}" class="${checks.has(s.name) ? 'done' : ''}" title="${esc(s.recipes.join(' · '))}">${esc(s.name)}<span class="uses">${s.recipes.length} recipes</span></li>`).join('')}</ul></section>`).join('')}</div>` +
+      `<div class="gfoot"><button type="button" id="gclear">Clear checks</button><span>Counted from every recipe in the cookbook, so the list updates as recipes are added.</span></div>`;
   };
 
   const showSearch = q => {
@@ -295,7 +421,14 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
 
   const route = () => { const q = $('#q').value.trim(); q.length >= 2 ? showSearch(q) : showSection(); };
 
-  $('#main').addEventListener('click', e => { const li = e.target.closest('ul.ing li'); if (li) li.classList.toggle('done'); });
+  $('#main').addEventListener('click', e => {
+    const li = e.target.closest('ul.ing li');
+    if (li) {
+      li.classList.toggle('done');
+      if (li.dataset.staple) { const c = loadChecks(); li.classList.contains('done') ? c.add(li.dataset.staple) : c.delete(li.dataset.staple); saveChecks(c); }
+    }
+    if (e.target.id === 'gclear') { saveChecks(new Set()); document.querySelectorAll('li[data-staple]').forEach(x => x.classList.remove('done')); }
+  });
   $('#q').addEventListener('input', route);
   $('#main').addEventListener('click', e => { if (e.target.id === 'again') { $('#pk').innerHTML = pickHtml(); } });
   $('#tabs').addEventListener('click', e => { if (e.target.closest('.tab') && $('#q').value) { $('#q').value = ''; setTimeout(route, 0); } });
