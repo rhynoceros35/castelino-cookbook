@@ -235,148 +235,6 @@
      "comingSoon": false
     },
     {
-     "title": "Apple Cinnamon Muffins",
-     "blocks": [
-      {
-       "t": "ing",
-       "x": "1½ cups flour",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "¾ cup sugar",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ tsp salt (optional)",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 tsp baking powder",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 tsp ground cinnamon",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "⅓ cup oil",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 egg",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "⅓ cup milk",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1–2 apples (peeled, cored, chopped)",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Bake at 400°F for 20–25 minutes.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Makes 6 large muffins.",
-       "l": 0
-      }
-     ],
-     "comingSoon": false
-    },
-    {
-     "title": "Carrot Muffins",
-     "blocks": [
-      {
-       "t": "ing",
-       "x": "2 cups flour",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 tsp cinnamon",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1½ tsp baking powder",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 tsp baking soda",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ tsp salt (optional)",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "¼ tsp ground nutmeg",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 tsp vanilla",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "4 eggs",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1¼ cup brown sugar",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup canola oil",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 cups grated carrots",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Mix the flour, cinnamon, baking powder, baking soda, salt and nutmeg together.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "In another bowl, mix the vanilla, eggs, brown sugar, oil and carrots.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Combine the two mixtures.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Bake at 350°F for 15–20 minutes.",
-       "l": 0
-      }
-     ],
-     "comingSoon": false
-    },
-    {
      "title": "Waffles",
      "blocks": [
       {
@@ -417,178 +275,6 @@
       {
        "t": "ing",
        "x": "2 tsp cinnamon",
-       "l": 0
-      }
-     ],
-     "comingSoon": false
-    },
-    {
-     "title": "Blueberry Muffins",
-     "blocks": [
-      {
-       "t": "ing",
-       "x": "1 cup sugar",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ cup butter",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 large eggs",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 tbsp vegetable oil",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup sour cream",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ cup milk",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 tbsp grated lemon zest",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "3 cups flour",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 tbsp baking powder",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ tsp baking soda",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "¾ tsp salt",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 cups blueberries",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Bake at 375°F.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Makes 16 muffins.",
-       "l": 0
-      }
-     ],
-     "comingSoon": false
-    },
-    {
-     "title": "Banana Muffins",
-     "blocks": [
-      {
-       "t": "ing",
-       "x": "4 tsp baking powder",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 cups yogourt",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 tsp baking soda",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup brown sugar",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 eggs",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "⅔ cup oil",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup oat bran",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup whole bran",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 tsp vanilla",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "2 cups flour",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "½ tsp salt",
-       "l": 0
-      },
-      {
-       "t": "ing",
-       "x": "1 cup add-in of your choice (chocolate chips, blueberries, etc.)",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "In a big bowl, mix together the yogourt and baking soda, and set aside.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "In another bowl, beat the eggs, oil and brown sugar. Add the oat bran, whole bran and vanilla.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Sift the flour, baking powder and salt.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Combine the 3 mixtures together gradually.",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Add the chocolate chips (or your add-in of choice).",
-       "l": 0
-      },
-      {
-       "t": "step",
-       "x": "Bake at 350°F for 30–35 minutes.",
        "l": 0
       }
      ],
@@ -4143,6 +3829,143 @@
       }
      ],
      "comingSoon": false
+    },
+    {
+     "title": "Carrot Pickle",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "50 small chillies",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tbsp chopped fresh ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "12 large garlic cloves (about 3 tbsp chopped fresh)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp turmeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp methi (fenugreek seeds)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp cumin seed",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "6 tsp chilli powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp mustard seed",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 lb carrots (approx. 6; about 1 medium glass bowl)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2½ cups oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 tsp paprika",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Roast the methi seeds and grind to a powder.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix all the above ingredients (except the sugar)…",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chili Fry",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2–3 onions",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2–3 tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Saffron",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Green chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Coriander (fresh)",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -4587,6 +4410,402 @@
       {
        "t": "ing",
        "x": "Salt",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Baked Goods",
+   "icon": "🧁",
+   "recipes": [
+    {
+     "title": "Apple Cinnamon Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1½ cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp ground cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1–2 apples (peeled, cored, chopped)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 400°F for 20–25 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes 6 large muffins.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Carrot Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ground nutmeg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup canola oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups grated carrots",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix the flour, cinnamon, baking powder, baking soda, salt and nutmeg together.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In another bowl, mix the vanilla, eggs, brown sugar, oil and carrots.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Combine the two mixtures.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 15–20 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Blueberry Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 large eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sour cream",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp grated lemon zest",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups blueberries",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 375°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes 16 muffins.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Bran Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups yogourt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅔ cup oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup oat bran",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup whole bran",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup add-in of your choice (chocolate chips, blueberries, etc.)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a big bowl, mix together the yogourt and baking soda, and set aside.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In another bowl, beat the eggs, oil and brown sugar. Add the oat bran, whole bran and vanilla.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sift the flour, baking powder and salt.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Combine the 3 mixtures together gradually.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the chocolate chips (or your add-in of choice).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 30–35 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Banana Bread",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cups sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tbsp yogourt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup mashed banana pulp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat the oven to 350°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cream the butter and sugar. Add the eggs, very lightly beaten, and the baking soda dissolved in the yogourt. Beat well.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the bananas, flour and vanilla. Mix well.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake in a greased and floured 8-inch square or 9-inch tube pan for 35–45 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "For a large tube pan, double the recipe and bake for 1 hour 15 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "For cupcakes: makes 30; bake for 10–14 minutes.",
        "l": 0
       }
      ],
@@ -5596,6 +5815,199 @@
       {
        "t": "step",
        "x": "Cut with a buttered knife.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Rice Crispy Squares",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¼ cup (50 mL) butter or margarine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 cups (1.25 L) miniature marshmallows",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp (2 mL) vanilla extract",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 cups (1.25 L) Rice Krispies cereal",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a large saucepan over low heat, melt the butter. Add the marshmallows and stir until melted and well blended.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Remove from the heat and stir in the vanilla.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the cereal, stirring until coated.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Using a lightly buttered spatula, press into a 13 × 9-inch (3.5 L) pan.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cool, then cut into squares.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Oatmeal Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¾ cup butter/margarine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup granulated sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅔ cup all-purpose flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cups oats",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp cinnamon (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1–1½ cups raisins/chocolate chips",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 10–15 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Rocky Road Squares",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cups graham wafer crumbs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cups chopped nuts",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 pkg (300 g) semi-sweet chocolate chips",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cups miniature marshmallows",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 can Eagle Brand sweetened condensed milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 squares semi-sweet chocolate, melted",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat the oven to 350°F. Melt the butter in a 13 × 9-inch pan in the oven.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle the crumbs over the butter, mix together and press into the bottom of the pan.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Layer the nuts, chocolate chips and marshmallows over the crust.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Drizzle the Eagle Brand evenly over everything.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake for 25–30 minutes, or until golden brown.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Drizzle with the melted chocolate. Cool, then cut into squares.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes about 32 squares.",
        "l": 0
       }
      ],
