@@ -1,6 +1,6 @@
 {
  "title": "FamilyCookbook_Final",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "sections": [
   {
    "name": "Breakfast",
@@ -244,6 +244,169 @@
      "title": "Salmon Tartar",
      "blocks": [],
      "comingSoon": true
+    },
+    {
+     "title": "Lobster Dip",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 can lobster (frozen section at club price)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "250 g cream cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup mayonnaise",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp French salad dressing",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp lemon juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Flakes of onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Parsley",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix all of the above together, chill and serve.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Can be made 1 or 2 days before.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Oyster Dip",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 can smoked oysters (drained)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "125 g cream cheese (½ cup)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp Miracle Whip",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Green part of shallot, chopped",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Blend everything but the oysters.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the oysters at the end and blend for a few seconds.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Can be made a day before.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Oven-Baked Brie or Camembert",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 round of cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup port",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup dried cranberries",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 red onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup pine nuts",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup black olives",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix port & cranberries. Soak for 20 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Roast the pine nuts.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sauté onions in butter. Add the port mix.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add pine nuts & olives.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 10 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -1429,6 +1592,67 @@
       }
      ],
      "comingSoon": false
+    },
+    {
+     "title": "Sausage Pasta Sauce",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "3 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 onion, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp crushed fresh garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 bay leaf",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup white wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Italian seasoning",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sprinkle of crushed chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2–3 sausages (depending on how much meat you want)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp salt (add more if needed)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 can tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp hot chili pesto",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -2114,6 +2338,88 @@
       {
        "t": "step",
        "x": "Create mixture, dip beaten chicken into egg mixture, dip in bread crumbs & fry",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Dijon Garlic Fish Marinade",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "3 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp red wine vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp minced garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp kosher salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp Worcestershire",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ground black pepper",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Whisk everything together and coat the fish.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Herbes de Provence Fish Marinade",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp red wine vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp herbes de Provence",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp kosher salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ground black pepper",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Whisk everything together and coat the fish.",
        "l": 0
       }
      ],
@@ -2916,6 +3222,174 @@
      "title": "Risotto",
      "blocks": [],
      "comingSoon": true
+    },
+    {
+     "title": "Egg Salad",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "6 hard-boiled eggs, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup celery with leaves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup chopped chives",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup chopped dill pickles",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup chopped arugula",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp Hellmann's mayo",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix everything together.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Serve on pumpernickel, rye or black bread.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Spinach Salad with Strawberries & Walnuts",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 tbsp balsamic vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp honey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 oz (152 g) baby spinach",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ lb (227 g) fresh strawberries",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup walnut halves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ lb (113 g) blue or goat cheese (pulled into small nuggets)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Place the vinegar, oil, mustard, honey, salt & pepper in a salad bowl and whisk to combine.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the spinach, strawberries, walnuts and cheese, and toss to coat.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Serve, making sure some of the strawberries, walnuts and cheese decorate the top.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Cauliflower Bake",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 medium head cauliflower",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 large garlic cloves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp lemon juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp parmesan",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 450°F for 25 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -3327,6 +3801,143 @@
       {
        "t": "step",
        "x": "Cool and store in the refrigerator. Break into pieces.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Peanut Butter Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1½ cups all-purpose flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup peanut butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup margarine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup honey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat oven to 350°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Beat the peanut butter, margarine, brown sugar and honey together. Beat well.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the egg and vanilla, then gradually mix in the flour (with the baking soda and salt).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Roll into 1-inch balls. Dip a fork in flour and press down on each ball.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake!",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Fudge",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅔ cup butter or margarine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 can condensed milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups icing sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix sugar, butter & milk until smooth.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Microwave on high for 6 minutes, stopping to stir every 2 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Let sit 2 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add icing sugar & vanilla. Beat until smooth.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Pour into a lightly greased 8×8\" pan.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Let set. Cut into squares.",
        "l": 0
       }
      ],
