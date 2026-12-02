@@ -421,6 +421,178 @@
       }
      ],
      "comingSoon": false
+    },
+    {
+     "title": "Blueberry Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 large eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sour cream",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp grated lemon zest",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups blueberries",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 375°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes 16 muffins.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Banana Muffins",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups yogourt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅔ cup oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup oat bran",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup whole bran",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp vanilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup add-in of your choice (chocolate chips, blueberries, etc.)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a big bowl, mix together the yogourt and baking soda, and set aside.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In another bowl, beat the eggs, oil and brown sugar. Add the oat bran, whole bran and vanilla.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sift the flour, baking powder and salt.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Combine the 3 mixtures together gradually.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the chocolate chips (or your add-in of choice).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 350°F for 30–35 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -428,11 +600,6 @@
    "name": "Appetizers",
    "icon": "🥂",
    "recipes": [
-    {
-     "title": "Salmon Tartar",
-     "blocks": [],
-     "comingSoon": true
-    },
     {
      "title": "Lobster Dip",
      "blocks": [
@@ -591,6 +758,279 @@
       {
        "t": "step",
        "x": "Bake at 350°F for 10 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Salmon & Avocado Tartare Spoons",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "500 g (1 lb) skinless fresh salmon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 ripe avocados",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp (30 mL) olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp (15 mL) fresh grated ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp (30 mL) lime juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp (30 mL) chives, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 large plain tortilla",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vegetable oil (to brush the tortilla)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "36 small Chinese spoons",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cut the salmon into small (¼-inch) pieces and place in a large bowl. Dice the avocados the same way and mix well with the salmon.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the olive oil, ginger, lime juice and chives. Season with salt & pepper, mix, and adjust the seasoning if needed.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "For the chips, brush the top of the tortilla with vegetable oil and cut it into 1-inch squares. Place on a cookie sheet with a second sheet on top and bake in a hot oven for 10–15 minutes, until golden and crispy.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "To serve, put a quenelle (about 1 tbsp) of tartare in each Chinese spoon with a tortilla chip. Finish with a pinch of sea salt if desired.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes about 36 cold canapés.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Flank Steak & Greek Salad Skewers",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "500 g (1 lb) beef flank",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cloves garlic, minced",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5–6 black olives, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 shallot, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tsp (15 mL) fresh oregano, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp (50 mL) red wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp (50 mL) olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cucumber",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 medium onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "400 g (13 oz) feta cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "36 medium bamboo skewers",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Make a marinade with the garlic, olives, shallot, oregano, red wine and olive oil. Slice the flank into 36 small strips against the grain and marinate in half the marinade for about 20 minutes (save the rest for finishing).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cut the cucumber into quarters lengthwise, then into ½-inch pieces.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cut the onion and tomatoes into pieces the same size as the cucumber.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Assemble each skewer by weaving the beef strip between a piece of cucumber, onion and tomato, finishing with the end of the beef.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Place the skewers on a baking sheet and broil on the top rack for just a few minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Out of the oven, add a small cube of feta to the end of each skewer and drizzle with the reserved marinade. Serve hot.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes about 36 hot canapés.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Spicy Lamb Meatball Skewers with Red Wine Sauce",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "500 g (1 lb) lean ground lamb",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 clove garlic, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tsp (15 mL) fresh coriander, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp (2 mL) ground cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Flour (for coating)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp (45 mL) olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "36 decorative cocktail picks",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "100 mL (⅖ cup) red wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 shallot, finely chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp (2 mL) freshly crushed peppercorns",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup (250 mL) demi-glace",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a bowl, combine the lamb, garlic, coriander, cumin, salt and pepper.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Shape into 36 small, tightly rolled balls. Coat in flour and cook for several minutes in the hot oil. Keep warm on a platter.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "For the sauce, reduce the red wine with the shallot and peppercorns. When it has reduced by ¾, add the demi-glace and cook a few minutes. Season.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "To serve, put a teaspoon of sauce in a small verrine (glass) and top with a lamb meatball on a pick, garnished with a cilantro leaf.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Makes about 36 hot canapés.",
        "l": 0
       }
      ],
@@ -2710,6 +3150,112 @@
       {
        "t": "step",
        "x": "Whisk everything together and coat the fish.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken & Orzo",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Bone-in chicken thighs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Steak spice, garlic powder & onion powder (for the marinade)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 onion, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4–5 cloves fresh garlic, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ red pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Italian spice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chicken or veg broth",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Bomba",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp tomato paste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mushrooms",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Orzo",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Marinate the chicken thighs in steak spice, garlic powder and onion powder.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sear the chicken in a pan, then remove.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In the drippings, sauté the onion, then the garlic, then the red pepper.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the tomato paste, Bomba and broth.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the oregano, Italian spice and salt.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cook for a few minutes, then return the chicken to the pan. Add the mushrooms at the end.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Serve over cooked orzo.",
        "l": 0
       }
      ],
@@ -4973,6 +5519,87 @@
       }
      ],
      "comingSoon": false
+    },
+    {
+     "title": "Almond Fudge",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 × 500 mL 35% cream (whipping cream)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ lb almonds (raw, natural, unsalted)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3⅔ cups sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 oz butter (Lactantia unsalted, 113.5 g bar)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2% milk (for grinding the almonds)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp vanilla essence",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Clean the almonds: soak them in hot water, peel, then dry.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Make the almonds into a paste: grind them in small batches in a blender, adding 2% milk as you grind.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix the almond paste, cream and sugar in a big pot before placing it on the stove. Use the big pot!",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Put the pot on the stove and start at low heat (5). When the mixture thickens a little, reduce the heat even more (2–3). Stir constantly.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the 2 tsp vanilla essence at separate intervals.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Use ⅓ of the butter bar to grease your cutting board and rolling pin. Add the rest of the butter to the mixture slowly.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "To check if it's ready, drop a piece in cold water; if it hardens, remove from the heat. Second test: put a little on a spoon and wait to see if it hardens.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Put the toffee on the greased cutting board and flatten it with wax paper and the rolling pin.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cut with a buttered knife.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
     }
    ]
   },
@@ -5114,6 +5741,251 @@
       {
        "t": "ing",
        "x": "Chinese broccoli",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Quick Meals",
+   "icon": "⚡",
+   "recipes": [
+    {
+     "title": "Quick Meals",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Quessilada",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Hamburgers",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Butter chicken",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Shrimp chili fry",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Dahl – fried shrimp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Dahl – fried fish",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chickpeas",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mince",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Christmas",
+   "icon": "🎄",
+   "recipes": [
+    {
+     "title": "Christmas Spread",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Appetizers"
+      },
+      {
+       "t": "ing",
+       "x": "Charcuterie board",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Shrimp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Smoked salmon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Oyster dip",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Dinner"
+      },
+      {
+       "t": "ing",
+       "x": "Turkey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sorpotel",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Ham",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Rice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Voras",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salad",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Beets",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Carrots",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Sweets"
+      },
+      {
+       "t": "ing",
+       "x": "Toffee",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Brittle",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cookies",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chocolate",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Log cake",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Christmas Day Menu (Dec 25)",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Morning"
+      },
+      {
+       "t": "ing",
+       "x": "Bagels",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Smoked salmon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Banana bread",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Fruit",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Evening"
+      },
+      {
+       "t": "ing",
+       "x": "Lamb biryani",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sorpotel",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Naan",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Voras",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Ham",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Bean salad",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Green salad",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Veggies (beans, Brussels sprouts)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Beets",
        "l": 0
       }
      ],

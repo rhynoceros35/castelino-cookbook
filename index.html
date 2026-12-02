@@ -174,6 +174,14 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'section';
   let data = null;
+  // List-style pages (no recipes): label, home-tile preview and page subtitle
+  const NOTES = {
+    'Lunch Ideas': { lbl: 'Ideas & snacks', peek: 'Sandwiches, wraps, snacks', sub: 'Ideas & snacks for packed lunches' },
+    'Quick Meals': { lbl: 'Weeknight ideas', sub: 'Fast go-to meals for busy nights' },
+    'Christmas': { lbl: 'Holiday menu', peek: 'The Christmas spread & Christmas Day menu', sub: 'The family Christmas spread and the Christmas Day menu' }
+  };
+  const isNote = s => !!NOTES[s.name];
+  const notePeek = s => NOTES[s.name].peek || s.recipes.flatMap(r => r.blocks.filter(b => b.t === 'ing').map(b => b.x)).slice(0, 3).join(' · ');
 
   const hl = (text, q) => {
     const t = esc(text);
@@ -182,8 +190,9 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     return t.replace(re, '<mark>$1</mark>');
   };
 
-  const counts = r => {
+  const counts = (r, note) => {
     const i = r.blocks.filter(b => b.t === 'ing').length, s = r.blocks.filter(b => b.t === 'step').length;
+    if (note) return i + (i === 1 ? ' item' : ' items');
     const parts = [];
     if (i) parts.push(i + (i === 1 ? ' ingredient' : ' ingredients'));
     if (s) parts.push(s + (s === 1 ? ' step' : ' steps'));
@@ -208,14 +217,14 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     return `<div class="rb one"><div class="col">${html}</div></div>`;
   };
 
-  const card = (r, q, open) => r.comingSoon
+  const card = (r, q, open, note) => r.comingSoon
     ? `<div class="rc soon"><div class="sm"><h3>${hl(r.title, q)}<span class="meta">Recipe coming soon</span></h3><span class="tag">Coming soon</span></div></div>`
-    : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
+    : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r, note)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
 
   const renderTabs = active => {
     $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a>` + data.sections.map(s => {
       const id = slug(s.name), live = s.recipes.filter(r => !r.comingSoon).length;
-      return `<a class="tab" href="#${id}" aria-current="${id === active}">${esc(s.icon)} ${esc(s.name)} <small>${s.name === 'Lunch Ideas' ? '' : live}</small></a>`;
+      return `<a class="tab" href="#${id}" aria-current="${id === active}">${esc(s.icon)} ${esc(s.name)} <small>${isNote(s) ? '' : live}</small></a>`;
     }).join('');
     const cur = $('.tab[aria-current=true]');
     if (cur) cur.scrollIntoView({block: 'nearest', inline: 'center'});
@@ -234,12 +243,14 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
 
   const showHome = () => {
     renderTabs('home');
-    const tiles = data.sections.map(s => {
+    const tile = s => {
       const rs = s.recipes.filter(live), n = rs.length;
-      const lbl = s.name === 'Lunch Ideas' ? 'Ideas & snacks' : n ? `${n} recipe${n === 1 ? '' : 's'}` : 'Coming soon';
-      const peek = s.name === 'Lunch Ideas' ? 'Sandwiches, wraps, snacks' : (n ? rs : s.recipes).slice(0, 3).map(r => r.title).join(' · ');
+      const lbl = isNote(s) ? NOTES[s.name].lbl : n ? `${n} recipe${n === 1 ? '' : 's'}` : 'Coming soon';
+      const peek = isNote(s) ? notePeek(s) : (n ? rs : s.recipes).slice(0, 3).map(r => r.title).join(' · ');
       return `<a class="tile" href="#${slug(s.name)}"><span class="ti">${esc(s.icon)}</span><span class="tt"><b>${esc(s.name)}</b><small>${lbl}</small><em>${esc(peek)}</em></span></a>`;
-    }).join('');
+    };
+    const tiles = data.sections.filter(s => !isNote(s)).map(tile).join('');
+    const noteTiles = data.sections.filter(isNote).map(tile).join('');
     $('#main').innerHTML = `
       <section class="welcome">
         <div>
@@ -254,6 +265,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       </section>
       <div class="shead"><h2>Browse the cookbook</h2><p>Pick a section to see its recipes</p></div>
       <div class="tiles">${tiles}</div>
+      ${noteTiles ? `<div class="shead"><h2>Meal planning notes</h2><p>Go-to lists for lunches, busy nights and the holidays</p></div><div class="tiles">${noteTiles}</div>` : ''}
       <section class="pick">
         <div class="pk-head"><h2>Not sure what to make?</h2><button type="button" id="again">Show me another</button></div>
         <div id="pk">${pickHtml()}</div>
@@ -266,8 +278,9 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     if (!s) return showHome();
     renderTabs(slug(s.name));
     const live = s.recipes.filter(r => !r.comingSoon).length, soon = s.recipes.length - live;
-    const sub = s.name === 'Lunch Ideas' ? 'Ideas & snacks for packed lunches' : `${live} recipe${live === 1 ? '' : 's'}${soon ? ` · ${soon} coming soon` : ''}`;
-    $('#main').innerHTML = `<div class="shead"><h2>${esc(s.icon)} ${esc(s.name)}</h2><p>${sub}</p></div><p class="hint">Tap a recipe to open it.</p><div class="grid">${s.recipes.map(r => card(r, '', s.recipes.length === 1)).join('')}</div>`;
+    const note = isNote(s);
+    const sub = note ? NOTES[s.name].sub : `${live} recipe${live === 1 ? '' : 's'}${soon ? ` · ${soon} coming soon` : ''}`;
+    $('#main').innerHTML = `<div class="shead"><h2>${esc(s.icon)} ${esc(s.name)}</h2><p>${sub}</p></div>${note ? '' : '<p class="hint">Tap a recipe to open it.</p>'}<div class="grid">${s.recipes.map(r => card(r, '', note || s.recipes.length === 1, note)).join('')}</div>`;
   };
 
   const showSearch = q => {
@@ -276,7 +289,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     const groups = data.sections.map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
     const total = groups.reduce((a, g) => a + g.hits.length, 0);
     $('#main').innerHTML = `<div class="shead"><h2>Results for “${esc(q)}”</h2><p>${total} recipe${total === 1 ? '' : 's'}</p></div>` +
-      (total ? groups.map(g => `<section class="rgroup"><h2>${esc(g.s.icon)} ${esc(g.s.name)}</h2><div class="grid">${g.hits.map(r => card(r, q, total <= 2)).join('')}</div></section>`).join('')
+      (total ? groups.map(g => `<section class="rgroup"><h2>${esc(g.s.icon)} ${esc(g.s.name)}</h2><div class="grid">${g.hits.map(r => card(r, q, total <= 2, isNote(g.s))).join('')}</div></section>`).join('')
              : `<p class="empty">Nothing matches “${esc(q)}” yet. Try a single ingredient, like “garlic”.</p>`);
   };
 
@@ -290,8 +303,8 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
 
   fetch('recipes.json', {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
     data = d;
-    const all = d.sections.flatMap(s => s.recipes), live = all.filter(r => !r.comingSoon).length;
-    $('#stats').innerHTML = `<span><b>${live}</b>recipes</span><span><b>${d.sections.length}</b>sections</span><span><b>${all.length - live}</b>coming soon</span>`;
+    const secs = d.sections.filter(s => !isNote(s)), all = secs.flatMap(s => s.recipes), live = all.filter(r => !r.comingSoon).length;
+    $('#stats').innerHTML = `<span><b>${live}</b>recipes</span><span><b>${secs.length}</b>sections</span><span><b>${all.length - live}</b>coming soon</span>`;
     const dt = new Date(d.updated + 'T12:00:00');
     $('#upd').textContent = 'Last updated ' + dt.toLocaleDateString('en-CA', {year: 'numeric', month: 'long', day: 'numeric'}) + ' from the family Google Doc.';
     route();
