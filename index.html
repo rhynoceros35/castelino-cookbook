@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Castelino Family Cookbook</title>
+<meta name="description" content="Recipes made with love, served to many, and cooked by all. The Castelino family cookbook, est. 1993.">
+<meta name="theme-color" content="#B22234">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Cookbook">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Castelino Family Cookbook">
+<meta property="og:description" content="Recipes made with love, served to many, and cooked by all.">
+<meta property="og:image" content="https://rhynoceros35.github.io/castelino-cookbook/thumb.png">
+<meta property="og:url" content="https://rhynoceros35.github.io/castelino-cookbook/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, proud, heirloom — a family's own book, easy to use with flour on your hands.
+   IDEA: a heraldic recipe box — the family crest on the lid, gold index tabs for each section.
+   PICTURE: a red-and-gold crest with crossed spoon and whisk under a silver chevron, on a red masthead.
+   COLOUR and TYPE: gules red #B22234 dominant, gold #D4A017 support, silver #C0C0C0 rules, argent #F8F6F0 ground; Fraunces + Source Sans 3.
+   LAYOUT: red masthead (crest + title + search), sticky tab row, a grid of fold-open recipe cards. */
+:root{color-scheme:light dark;
+  --red:#B22234;--gold:#D4A017;--silver:#C0C0C0;--argent:#F8F6F0;
+  --bg:light-dark(#F8F6F0,#160d0f);--card:light-dark(#fff,#221417);--ink:light-dark(#2a1a1c,#F8F6F0);
+  --mute:light-dark(#6d5d5f,#c9bfc0);--rule:light-dark(#C0C0C0,#4a3a3d);--mast:light-dark(#B22234,#5e111b);
+  --accent:light-dark(#B22234,#e2626f);--goldtx:light-dark(#8a6500,#D4A017)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;margin:0;text-wrap:balance}
+html{scroll-padding-top:72px}
+.mast{background:var(--mast);color:var(--argent);padding:calc(clamp(24px,4vw,56px) + env(safe-area-inset-top)) max(5vw,16px,env(safe-area-inset-right)) clamp(28px,4vw,48px) max(5vw,16px,env(safe-area-inset-left));position:relative;overflow:hidden}
+.mast::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 24px,var(--silver) 24px 30px)}
+.mwrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,56px);align-items:center}
+.crest{width:clamp(150px,22vw,250px);height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.28))}
+.kicker{color:var(--gold);font-weight:600;margin:0 0 8px;font-size:16px}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;color:var(--argent)}
+.lede{margin:12px 0 22px;max-width:46ch;color:#f3e9e4;font-size:17px}
+.search{position:relative;max-width:520px}
+.search input{width:100%;font:inherit;font-size:17px;padding:13px 16px 13px 46px;border-radius:12px;border:2px solid var(--gold);background:var(--argent);color:#2a1a1c;min-height:50px}
+.search input:focus{outline:3px solid var(--silver);outline-offset:2px}
+.search svg{position:absolute;left:15px;top:50%;translate:0 -50%;width:20px;height:20px;color:var(--red)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:15px;color:#f3e9e4}
+.stats b{color:var(--gold);font-size:20px;font-family:Fraunces,Georgia,serif;margin-right:4px}
+.tabs{position:sticky;top:0;padding-top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.tabs .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);overflow-x:auto;scrollbar-width:thin}
+.tab{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:10px 10px 4px 4px;border:1px solid var(--rule);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.tab small{color:var(--mute);font-weight:400}
+.tab:hover{border-color:var(--gold)}
+.tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tab[aria-current=true]{background:var(--red);border-color:var(--red);color:var(--argent);box-shadow:inset 0 -4px 0 var(--gold)}
+.tab[aria-current=true] small{color:#f3dfa0}
+main{max-width:1240px;margin:0 auto;padding:clamp(24px,3.5vw,48px) max(5vw,16px) 40px}
+.shead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--gold)}
+.shead h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1}
+.shead p{margin:0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.rc{background:var(--card);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.rc[open]{border-color:var(--gold);box-shadow:0 8px 24px rgba(120,20,30,.12);grid-column:1/-1}
+.rc summary,.sm{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:16px 18px;min-height:64px}
+.rc summary::-webkit-details-marker{display:none}
+.rc summary:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.rc h3{font-size:20px;line-height:1.2;flex:1}
+.meta{display:block;font:14px/1.3 "Source Sans 3",sans-serif;color:var(--mute);margin-top:3px;font-weight:400}
+.chev{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--goldtx);transition:rotate .2s}
+.rc[open] .chev{rotate:180deg}
+.soon{border-style:dashed}.soon summary{cursor:default}.soon h3{color:var(--mute)}
+.tag{flex:none;font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--rule);color:var(--mute)}
+.rb{padding:2px 22px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 40px;border-top:1px solid var(--rule)}
+.rb.one{grid-template-columns:minmax(0,1fr)}
+.col h4{font:600 15px/1.3 "Source Sans 3",sans-serif;color:var(--accent);margin:18px 0 8px}
+.sub{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:18px;margin:18px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+ul.ing{list-style:none;margin:0;padding:0}
+ul.ing li{position:relative;padding:7px 4px 7px 26px;border-bottom:1px dotted var(--rule);cursor:pointer;-webkit-tap-highlight-color:transparent}
+ul.ing li::before{content:"";position:absolute;left:6px;top:15px;width:9px;height:9px;rotate:45deg;background:var(--gold)}
+ul.ing li.done{color:var(--mute);text-decoration:line-through}
+ul.ing li.done::before{background:var(--silver)}
+ul.ing li.l1{margin-left:20px}
+ol.steps{margin:0;padding:0;list-style:none}
+ol.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:8px 0}
+ol.steps li span{width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--argent);display:grid;place-items:center;font:600 14px/1 "Source Sans 3",sans-serif;margin-top:1px}
+.note{font-style:italic;color:var(--mute);margin:12px 0 0}
+.empty{padding:40px 20px;text-align:center;color:var(--mute);border:1px dashed var(--rule);border-radius:14px}
+mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.rgroup{margin-bottom:32px}.rgroup h2{font-size:24px;margin-bottom:12px}
+.welcome{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:center;margin-bottom:44px}
+.welcome h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;color:var(--accent);margin-bottom:12px}
+.welcome p{margin:0;font-size:18px;max-width:58ch}
+.vals{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vals li{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:10px;padding:12px 16px;display:grid}
+.vals b{font-family:Fraunces,Georgia,serif;font-size:19px;font-weight:650}.vals span{color:var(--mute);font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin-bottom:48px}
+.tile{display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--card);border:1px solid var(--rule);border-radius:14px;text-decoration:none;color:var(--ink);min-height:96px;transition:border-color .15s,translate .15s}
+.tile:hover{border-color:var(--gold);translate:0 -2px}.tile:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ti{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:26px;background:color-mix(in srgb,var(--red) 10%,var(--card));border:2px solid var(--gold)}
+.tt{display:grid;gap:1px}.tt b{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:650;line-height:1.2}
+.tt small{color:var(--accent);font-weight:600;font-size:14px}.tt em{color:var(--mute);font-size:14px;font-style:normal;line-height:1.35;margin-top:3px}
+.pick{background:color-mix(in srgb,var(--red) 7%,var(--bg));border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:16px;padding:clamp(18px,3vw,28px);margin-bottom:40px}
+.pk-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.pk-head h2{font-size:clamp(24px,3vw,30px)}
+.pick button{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--gold);background:var(--card);color:var(--ink);cursor:pointer}
+.pick button:hover{background:var(--gold);color:#2a1a1c}.pick button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.pk-from{margin:0 0 8px;color:var(--mute);font-size:15px}
+.pick .rc{grid-column:auto}
+@media(max-width:760px){.welcome{grid-template-columns:minmax(0,1fr)}}
+.hint{font-size:14px;color:var(--mute);margin:-8px 0 18px}
+footer{border-top:6px solid var(--red);background:var(--card);padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom));color:var(--mute);font-size:15px}
+footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:700px){.rb{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.mwrap{grid-template-columns:minmax(0,1fr)}.crest{grid-row:1;width:130px}.rc h3{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mwrap">
+    <div>
+      <p class="kicker">Recipes made with love, served to many, and cooked by all · Est. 1993</p>
+      <h1>The Castelino Family Cookbook</h1>
+      <p class="lede">Every recipe the family cooks, gathered in one place. Pick a section or search for a dish or an ingredient.</p>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
+        <input id="q" type="search" placeholder="Search: chicken, garlic, cookies…" aria-label="Search recipes and ingredients" autocomplete="off">
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <svg class="crest" viewBox="0 0 240 280" role="img" aria-label="Castelino family crest: a red and gold shield with a crossed silver fork and spoon and a crowned C">
+      <defs>
+        <linearGradient id="gF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9303f"/><stop offset="1" stop-color="#8c1726"/></linearGradient>
+        <linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c84a"/><stop offset="1" stop-color="#b78a0e"/></linearGradient>
+        <linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#a9a9a9"/></linearGradient>
+        <clipPath id="sh"><path d="M30 34h180v96c0 66-42 104-90 124C72 234 30 196 30 130z"/></clipPath>
+      </defs>
+      <path d="M22 26h196v104c0 72-46 114-98 136C68 244 22 202 22 130z" fill="url(#gG)"/>
+      <path d="M30 34h180v96c0 66-42 104-90 124C72 234 30 196 30 130z" fill="url(#gF)"/>
+      <g clip-path="url(#sh)">
+        
+        <path d="M20 190 120 118l100 72v34L120 152 20 224z" fill="url(#gS)"/>
+        <path d="M20 190 120 118l100 72v6L120 124 20 196z" fill="#fff" opacity=".55"/>
+      </g>
+      <g transform="translate(120 84) rotate(-34)">
+        <rect x="-3" y="-6" width="6" height="64" rx="3" fill="url(#gS)" stroke="#7d7d7d" stroke-width=".6"/>
+        <rect x="-2.4" y="-18" width="4.8" height="16" rx="1.5" fill="url(#gS)" stroke="#7d7d7d" stroke-width=".6"/><path d="M-9.5-48v22q0 9 9.5 11 9.5-2 9.5-11v-22h-2.6v20h-2.4v-20h-2.6v20h-2.4v-20h-2.6v20h-2.4v-20h-2.6v20h-2.4v-20z" fill="url(#gS)" stroke="#7d7d7d" stroke-width=".6"/>
+        <rect x="-1.2" y="-4" width="2.4" height="56" rx="1.2" fill="#fff" opacity=".45"/>
+      </g>
+      <g transform="translate(120 84) rotate(34)">
+        <path d="M-2-16 L-3.4 52q0 6 3.4 6 3.4 0 3.4-6L2-16z" fill="url(#gS)" stroke="#7d7d7d" stroke-width=".6"/>
+        <ellipse cx="0" cy="-33" rx="10" ry="15.5" fill="url(#gS)" stroke="#7d7d7d" stroke-width=".6"/>
+        <ellipse cx="-3" cy="-37" rx="3.6" ry="8" fill="#fff" opacity=".6"/>
+        <path d="M-1-12V48" stroke="#fff" stroke-width="1" opacity=".5"/>
+      </g>
+      <g><path d="M106 178l4 9h20l4-9-7 4.5-7-8-7 8z" fill="url(#gG)" stroke="#7a5a05" stroke-width=".6"/><rect x="109.5" y="187" width="21" height="3" rx="1" fill="url(#gG)"/><circle cx="106" cy="177" r="1.7" fill="url(#gG)"/><circle cx="120" cy="173.5" r="1.7" fill="url(#gG)"/><circle cx="134" cy="177" r="1.7" fill="url(#gG)"/><text x="120" y="229.6" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-weight="800" font-size="46" fill="#4d0a12" opacity=".55" transform="translate(1.3 1.7)">C</text><text x="120" y="229.6" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-weight="800" font-size="46" fill="url(#gG)" stroke="#fbe7a1" stroke-width=".6" paint-order="stroke">C</text></g>
+      <path d="M8 246c26 10 50-6 112-6s86 16 112 6l-10 22c-24 8-48-6-102-6s-78 14-102 6z" fill="#F8F6F0"/>
+      <path d="M8 246c26 10 50-6 112-6s86 16 112 6l-3 6c-26 8-48-6-109-6S38 260 11 252z" fill="#C0C0C0"/>
+      <text x="120" y="261" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="14" font-weight="650" fill="#B22234" letter-spacing="1">CASTELINO</text>
+    </svg>
+  </div>
+</header>
+<nav class="tabs" aria-label="Cookbook sections"><div class="scroll" id="tabs"></div></nav>
+<main id="main"><p class="empty">Opening the cookbook…</p></main>
+<footer><div><span id="upd"></span><span>Tap an ingredient to tick it off while you cook.</span></div></footer>
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'section';
+  let data = null;
+
+  const hl = (text, q) => {
+    const t = esc(text);
+    if (!q) return t;
+    const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/&/g,'&amp;') + ')', 'ig');
+    return t.replace(re, '<mark>$1</mark>');
+  };
+
+  const counts = r => {
+    const i = r.blocks.filter(b => b.t === 'ing').length, s = r.blocks.filter(b => b.t === 'step').length;
+    const parts = [];
+    if (i) parts.push(i + (i === 1 ? ' ingredient' : ' ingredients'));
+    if (s) parts.push(s + (s === 1 ? ' step' : ' steps'));
+    return parts.join(' · ') || 'Notes';
+  };
+
+  const body = (r, q) => {
+    let html = '', open = null, n = 0;
+    const close = () => { if (open) { html += open === 'ing' ? '</ul>' : '</ol>'; open = null; } };
+    for (const b of r.blocks) {
+      if (b.t === 'ing' || b.t === 'step') {
+        if (open !== b.t) { close(); html += b.t === 'ing' ? '<ul class="ing">' : '<ol class="steps">'; open = b.t; }
+        html += b.t === 'ing'
+          ? `<li class="${b.l ? 'l1' : ''}">${hl(b.x, q)}</li>`
+          : `<li><span>${++n}</span><div>${hl(b.x, q)}</div></li>`;
+      } else {
+        close();
+        html += b.t === 'sub' ? `<p class="sub">${hl(b.x, q)}</p>` : `<p class="note">${hl(b.x, q)}</p>`;
+      }
+    }
+    close();
+    return `<div class="rb one"><div class="col">${html}</div></div>`;
+  };
+
+  const card = (r, q, open) => r.comingSoon
+    ? `<div class="rc soon"><div class="sm"><h3>${hl(r.title, q)}<span class="meta">Recipe coming soon</span></h3><span class="tag">Coming soon</span></div></div>`
+    : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
+
+  const renderTabs = active => {
+    $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a>` + data.sections.map(s => {
+      const id = slug(s.name), live = s.recipes.filter(r => !r.comingSoon).length;
+      return `<a class="tab" href="#${id}" aria-current="${id === active}">${esc(s.icon)} ${esc(s.name)} <small>${s.name === 'Lunch Ideas' ? '' : live}</small></a>`;
+    }).join('');
+    const cur = $('.tab[aria-current=true]');
+    if (cur) cur.scrollIntoView({block: 'nearest', inline: 'center'});
+  };
+
+  const live = r => !r.comingSoon;
+  let pickIdx = -1;
+  const pickHtml = () => {
+    const pool = data.sections.flatMap(s => s.recipes.filter(r => live(r) && r.blocks.some(b => b.t === 'step')).map(r => ({r, s})));
+    if (!pool.length) return '';
+    let i; do { i = Math.floor(Math.random() * pool.length); } while (pool.length > 1 && i === pickIdx);
+    pickIdx = i;
+    const {r, s} = pool[i];
+    return `<p class="pk-from">${esc(s.icon)} From ${esc(s.name)}</p>${card(r, '', false)}`;
+  };
+
+  const showHome = () => {
+    renderTabs('home');
+    const tiles = data.sections.map(s => {
+      const rs = s.recipes.filter(live), n = rs.length;
+      const lbl = s.name === 'Lunch Ideas' ? 'Ideas & snacks' : n ? `${n} recipe${n === 1 ? '' : 's'}` : 'Coming soon';
+      const peek = s.name === 'Lunch Ideas' ? 'Sandwiches, wraps, snacks' : (n ? rs : s.recipes).slice(0, 3).map(r => r.title).join(' · ');
+      return `<a class="tile" href="#${slug(s.name)}"><span class="ti">${esc(s.icon)}</span><span class="tt"><b>${esc(s.name)}</b><small>${lbl}</small><em>${esc(peek)}</em></span></a>`;
+    }).join('');
+    $('#main').innerHTML = `
+      <section class="welcome">
+        <div>
+          <h2>Welcome to the family kitchen</h2>
+          <p>In our house, the kitchen is the heart of the home. We cook with love, we cook for a crowd, and everyone has a turn at the stove. These are the recipes we keep coming back to, written down so anyone can pick up a spoon and make them.</p>
+        </div>
+        <ul class="vals">
+          <li><b>Cooked with love</b><span>Every dish starts here.</span></li>
+          <li><b>Made for many</b><span>There's always room for one more plate.</span></li>
+          <li><b>Everyone cooks</b><span>Grab a recipe and jump in.</span></li>
+        </ul>
+      </section>
+      <div class="shead"><h2>Browse the cookbook</h2><p>Pick a section to see its recipes</p></div>
+      <div class="tiles">${tiles}</div>
+      <section class="pick">
+        <div class="pk-head"><h2>Not sure what to make?</h2><button type="button" id="again">Show me another</button></div>
+        <div id="pk">${pickHtml()}</div>
+      </section>`;
+  };
+
+  const showSection = () => {
+    const id = location.hash.slice(1);
+    const s = data.sections.find(x => slug(x.name) === id);
+    if (!s) return showHome();
+    renderTabs(slug(s.name));
+    const live = s.recipes.filter(r => !r.comingSoon).length, soon = s.recipes.length - live;
+    const sub = s.name === 'Lunch Ideas' ? 'Ideas & snacks for packed lunches' : `${live} recipe${live === 1 ? '' : 's'}${soon ? ` · ${soon} coming soon` : ''}`;
+    $('#main').innerHTML = `<div class="shead"><h2>${esc(s.icon)} ${esc(s.name)}</h2><p>${sub}</p></div><p class="hint">Tap a recipe to open it.</p><div class="grid">${s.recipes.map(r => card(r, '', s.recipes.length === 1)).join('')}</div>`;
+  };
+
+  const showSearch = q => {
+    renderTabs('');
+    const ql = q.toLowerCase();
+    const groups = data.sections.map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
+    const total = groups.reduce((a, g) => a + g.hits.length, 0);
+    $('#main').innerHTML = `<div class="shead"><h2>Results for “${esc(q)}”</h2><p>${total} recipe${total === 1 ? '' : 's'}</p></div>` +
+      (total ? groups.map(g => `<section class="rgroup"><h2>${esc(g.s.icon)} ${esc(g.s.name)}</h2><div class="grid">${g.hits.map(r => card(r, q, total <= 2)).join('')}</div></section>`).join('')
+             : `<p class="empty">Nothing matches “${esc(q)}” yet. Try a single ingredient, like “garlic”.</p>`);
+  };
+
+  const route = () => { const q = $('#q').value.trim(); q.length >= 2 ? showSearch(q) : showSection(); };
+
+  $('#main').addEventListener('click', e => { const li = e.target.closest('ul.ing li'); if (li) li.classList.toggle('done'); });
+  $('#q').addEventListener('input', route);
+  $('#main').addEventListener('click', e => { if (e.target.id === 'again') { $('#pk').innerHTML = pickHtml(); } });
+  $('#tabs').addEventListener('click', e => { if (e.target.closest('.tab') && $('#q').value) { $('#q').value = ''; setTimeout(route, 0); } });
+  window.addEventListener('hashchange', () => { $('#q').value = ''; route(); window.scrollTo({top: $('.tabs').offsetTop, behavior: 'smooth'}); });
+
+  fetch('recipes.json', {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+    data = d;
+    const all = d.sections.flatMap(s => s.recipes), live = all.filter(r => !r.comingSoon).length;
+    $('#stats').innerHTML = `<span><b>${live}</b>recipes</span><span><b>${d.sections.length}</b>sections</span><span><b>${all.length - live}</b>coming soon</span>`;
+    const dt = new Date(d.updated + 'T12:00:00');
+    $('#upd').textContent = 'Last updated ' + dt.toLocaleDateString('en-CA', {year: 'numeric', month: 'long', day: 'numeric'}) + ' from the family Google Doc.';
+    route();
+  }).catch(() => { $('#main').innerHTML = '<p class="empty">The cookbook couldn’t load. Check your connection and refresh the page.</p>'; });
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); }); }
+</script>
+</body>
+</html>

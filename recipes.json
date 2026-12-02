@@ -1,0 +1,3483 @@
+{
+ "title": "FamilyCookbook_Final",
+ "updated": "2026-12-01",
+ "sections": [
+  {
+   "name": "Breakfast",
+   "icon": "🍳",
+   "recipes": [
+    {
+     "title": "Crepes",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp vanilla extract",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Milk",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Pancakes",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cup milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "note",
+       "x": "Makes about 10."
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "High Protein Pancakes",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 Banana",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup Oats",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup Cottage Cheese",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Cinnamon Toast Strata",
+     "blocks": [
+      {
+       "t": "step",
+       "x": "Spray a baking dish with cooking spray",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cut bread into squares and spread into baking dish (approx. 8 slices)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle cinnamon on bread",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Combine the following into a bowl"
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Jess’ Homemade Granola",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 cup (250 mL) whole raw almonds",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup (125 mL) raw walnut halves or pieces",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¼ cup (300 mL) gluten-free rolled oats",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup (250 mL) good quality dark chocolate chips (I use the brand Camino)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup (125 mL) pumpkin seeds",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup (60 mL) raw sunflower seeds",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅓ cup (75 mL) shredded unsweetened coconut",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 teaspoons (10 mL) ground cinnamon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ teaspoon (1 mL) fine-grain sea salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup plus 2 tablespoons (90 mL) pure maple syrup or other liquid sweetener",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup (60 mL) coconut oil, melted",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 teaspoons (10 mL) pure vanilla extract",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat the oven to 275°F (140°C). Line a large rimmed baking sheet with parchment paper.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Place ½ cup (125 mL) of the almonds into a food processor and process for about 10 seconds, until a fine meal forms (similar in texture to sand). Transfer the almond meal to a large bowl.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In the food processor, combine the remaining ½ cup (125 mL) almonds and all of the walnuts and process for about 5 seconds, until finely chopped. You’ll be left with some larger pieces and some powdery meal, which is what you want. Add the mixture to the bowl with the almond meal.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the oats, pumpkin seeds, sunflower seeds, coconut, cinnamon, and salt to the bowl and stir to combine.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add the maple syrup, melted oil, and vanilla to the bowl with the dry ingredients and stir until thoroughly combined. Then add the chocolate chips and stir again (keeping them for last so they don’t melt).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "With a spatula, spread the granola into a ½-inch (1-cm) layer on the prepared baking sheet and gently press down to compact it slightly. Bake for 20 minutes, then rotate the pan and bake for 18 to 25 minutes more, or until the granola is lightly golden on the bottom and firm to the touch.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cool the granola on the pan for at least 1 hour before breaking it apart into clusters.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Store the granola in a glass jar in the fridge for 2 to 3 weeks, or freeze it for 4 to 5 weeks.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Appetizers",
+   "icon": "🥂",
+   "recipes": [
+    {
+     "title": "Salmon Tartar",
+     "blocks": [],
+     "comingSoon": true
+    }
+   ]
+  },
+  {
+   "name": "Mexican",
+   "icon": "🌮",
+   "recipes": [
+    {
+     "title": "Taco Meat",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 pound ground beef/turkey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2-3 pieces of garlic clove",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tablespoon chili powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ minced onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ teaspoon paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ teaspoon onion powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ teaspoon garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅛ teaspoon cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup water",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Guacamole",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Avocado",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Red Onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Teaspoon of Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cilantro",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic Powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cayenne Pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Shrimp/Chicken Tacos",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 tsp Jeera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp smoked paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp onion powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp chili flake",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp chili powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Mango Salsa",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Red onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Tomato",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Fresh mango",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Parsley (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cilantro",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mint (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Avocado",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Olive Oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vinegar (a little bit)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Asian",
+   "icon": "🍜",
+   "recipes": [
+    {
+     "title": "Pad Thai",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "8 oz Noodles",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp Sesame Oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chicken/Shrimp/Meat",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 cup of Shallots",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3/4 cup Pad Thai  (we used 1/8 cup each of fish oil, rice vinegar, soy , brown sugar,  juice, and sriracha)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup Bean Sprouts",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 cup Green Onions",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 cup Cilantro",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Stir Fry",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 tbsp light soy",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 tbsp dark soy",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp oyster",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp brown sugar 1 tbsp water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp sesame oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tsp vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Errol’s Bomba",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Beef Stir Fry",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Marinade"
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp soy  / teriyaki",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp mirin (or Shaoxing wine, sake, dry sherry, etc.)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 tsp white pepper (or black pepper)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp cornstarch",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp neutral-tasting oil (such as canola, grapeseed, vegetable oil, etc.)",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Beef and Onion Stir Fry"
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp soy  / teriyaki",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp oyster",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 tsp dark soy  (optional), for color",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp mirin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Beef broth as needed",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 tbsp water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp cornstarch",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken Katsu",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Curry"
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp avocado oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 (small) yellow onions (sliced)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄4 (large) Honey crisp apple",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tbsp Butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tbsp Flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 tbsp Curry powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp garam masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Chicken boullion cube",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1\" ginger (grated)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 garlic cloves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp Soy",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp Oyster",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3.5 cups water",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄4 tsp White pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄4 tsp Black Pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄2 tsp paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt (to taste)",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Chicken Katsu"
+      },
+      {
+       "t": "ing",
+       "x": "2 Chicken breast",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & pepper (to taste)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄4 cup Flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⁄2 cup Panko",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Oil (for frying)",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Korean Chicken",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 chicken thighs (bone-in or boneless)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp gochujang (Korean chili paste)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp soy sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp sesame oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp honey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp rice vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 garlic cloves, minced",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp fresh ginger, grated",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp neutral oil (vegetable or canola)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp toasted sesame seeds (for garnish)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 green onions, sliced (for garnish)",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Salad marinate"
+      },
+      {
+       "t": "ing",
+       "x": "Red chilli flakes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Lemon juice (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp rice vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp soy sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sesame oil",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Pasta",
+   "icon": "🍝",
+   "recipes": [
+    {
+     "title": "Chicken Stock Base Pasta",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 tablespoon olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "chicken breasts/shrimp/sausage/ham",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ teaspoon pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cloves garlic, minced",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Spinach",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mushrooms",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "vegetables",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup chicken broth (using leftover pasta water)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup 2% milk or milk of choice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Pasta of choice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1  tablespoon Italiano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Errol’s Bomba",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup Parmesan, optional",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tablespoons flour",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Creamy Tomato Spinach Pasta",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1/2 lb penne pasta",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 small onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cloves garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "15 oz can diced tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 tsp dried oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 tsp dried basil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "pinch red pepper flakes (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "freshly cracked pepper to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Tbsp tomato paste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 oz cream cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 cup grated Parmesan",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 9 oz. bag fresh spinach",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Sweet Tomato",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Tbsp Olive Oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cloves garlic, chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "28 oz crushed tomato, 1 can (795 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tablespoon pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ teaspoon red chili flakes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup heavy cream/2% milk(120 mL)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup parmesan cheese (55 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Italian seasoning",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Meat Sauce",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 pound Beef/Pork/Veal/ground meat/ (Cook in pot)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp crushed garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 canned tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tsp Italian seasoning",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4-5 tsp oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Bomba",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sprinkle of parmesan",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry meat till pink is gone",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add onion & garlic. Sauté for 5 minutes",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add salt, italian seasoning & garlic powder. Simmer for 5 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Puree canned tomatoes",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add to meat & cook on low heat",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Large Meat Sauce",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4.5  pound Beef/Pork/Veal/ground meat/ (Cook in pot)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 onions",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "12 garlic cloves",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 cans crushed tomato",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tsp italian seasoning",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "8 tsp oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 ½  salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup of white wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic powder",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry meat till pink is gone",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add onion & garlic. Sauté for 5 minutes",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add salt, italian seasoning & garlic powder. Simmer for 5 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Puree canned tomatoes",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add to meat & cook on low heat",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Lasagna",
+     "blocks": [],
+     "comingSoon": true
+    },
+    {
+     "title": "Pesto",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 cups fresh basil leaves, packed (can sub half the basil leaves with baby spinach)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 cup freshly grated Romano or Parmesan cheese (about 2 ounces)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 cup extra virgin olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/3 cup pine nuts (can sub chopped walnuts)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cloves garlic, minced (about 1 tablespoon)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 teaspoon salt, or more to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/8 teaspoon freshly ground black pepper, or more to taste",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Alfredo/White",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 tbsp butter (becel)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1-2 tsp lemon (preference)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2-3 tsp flour (the more flour the thicker the )",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup low fat milk (we use skim)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 tbsp cream cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup parmesan",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Penne Alla Vodka",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 LB Penne",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 LB Prosciutto (optional)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 Cloves Garlic, Sliced Thin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3/4 Cup Cream",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3-4 Tablespoons, Vodka",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Can Whole Peeled Tomatoes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Teaspoon Red Pepper Flakes",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Stem of Basil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/4 Cup Parsley, finely diced for garnish",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1/2 Cup Parm for garnish",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2-3 Tablespoons, Olive Oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Tablespoons, Unsalted Butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & Pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Mains & Protein",
+   "icon": "🍗",
+   "recipes": [
+    {
+     "title": "Steak",
+     "blocks": [
+      {
+       "t": "step",
+       "x": "Brush in Oil",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle Garlic Powder",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle Keg Steakhouse steak spice",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Grill",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Meatballs",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 kg veal/beef",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ breadcrumbs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ milk",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp onion powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic powder",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake 375  for 10-12 min",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Cajun Chicken Thighs",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 tbsp brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp granulated onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp thyme",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp oregano",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tbsp cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp Italian seasoning",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Lemon juice - to taste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "16 boneless chicken thighs",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "BBQ Chicken",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¼ cup ketchup",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp honey",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp cider or red wine vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp canola oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp worcestershire",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp dry mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp onion powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp kosher salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ chili powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "6 chicken breast or 10-14 chicken thighs",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Coriander Chicken",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 medium cloves garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup Cilantro/Coriander",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp Ground Black Pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup Olive Oil or Sesame Oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 pounds chicken wings or chicken legs",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken burger",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Mayo",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Dijon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cloves garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Worcestershire",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken Wings",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Chicken wings (x20)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Marinate  of your choice",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle garlic",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle Paprika",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle Salt",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Roll chicken wing in: Flour, Egg Yolk and Bread crumb",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cook on 350 for approximately 20-25 minutes",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Grilled Shrimp",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¼ cup canola oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp black pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp cayenne pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "12 shrimp = half a pound",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Roasted Salmon with Hoisin Glaze",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 lb salmon",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Marinade"
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup (50 mL) Hoisin sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup (50 mL) white wine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp (25 mL) balsamic vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp (15 mL) Asian chili sauce",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp (25 mL) vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt & freshly ground pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Lamb (Mustard & Herb Crusted Rack of Lamb)",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1.5 cups bread crumb",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tbsp Parsley (finely chopped)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp mint (Finely chopped)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 tsp rosemary (finely chopped)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp black pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3.5 tbsp olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 racks (trimmed fat off)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Stir together bread crumb, parsley, Mint, Salt & pepper in a bowl, then drizzle with 2.5 tbsp oil & toss till well combined.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Put oven rack in middle position & preheat to 400",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Season lamb with salt & pepper",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Pork Chop",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "4 pork chops",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup olive oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 teaspoons brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 teaspoons dijon mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 teaspoons soy",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 teaspoon teriyaki",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon lemon",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 teaspoons parsley leaves chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 teaspoons thyme leaves chopped",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 teaspoon salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 teaspoon pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon minced garlic",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix well in a tupperware then bbq.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Hamburgers",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Onion powder or Onions",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chilli powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Breadcrumbs",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "ULTIMATE Chicken Seasoning 🧂",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 Tbsp salt (34 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Tbsp smoked paprika (5 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Tbsp garlic powder (9 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Tbsp onion powder (8 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp cayenne pepper (3 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp oregano (1 g)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp cracked black pepper (1 g)",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Italian Chicken Cutlets Batter",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Dijon Mustard",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garlic Powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Bread crumbs",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Create mixture, dip beaten chicken into egg mixture, dip in bread crumbs & fry",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Indian",
+   "icon": "🍛",
+   "recipes": [
+    {
+     "title": "Fish & Shrimp Masala",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ tsp chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Pinch turmeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Pinch jeera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt to taste",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add vinegar to create paste",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Sprinkle with breadcrumb and fry",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Fish / Shrimp Curry",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Salt (to taste)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp Corriander",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Cummin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Safron",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp Tamarind Paste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Tomato or tomato paste",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Chop onion, fry till golden brown.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry spice well.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Then add tomato or tomato paste.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Finally, add tamarind and water.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "When it boils, add fish or shrimps.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Dahl",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "½ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup dahl",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 pinch chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 pinch turmeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 small onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 clove garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Fresh coriander",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Boil dahl until it is very soft",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Remove from the pot and set aside.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry onion and garlic until golden. Combine dahl into a pot with chili (cut in small pieces and all spices.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Stir together and sprinkle with chopped and fresh coriander. Add water if too thick.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken Tikka Masala",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Chicken Marinate"
+      },
+      {
+       "t": "ing",
+       "x": "Plain Yoghurt or Greek yoghurt ½ cup",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Ginger garlic paste or Ginger + Garlic 1 tbsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Red chilli powder 1 tbsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Coriander powder 1 tbsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cumin powder 1 tsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Turmeric powder 1 tsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mango powder 1 tsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Garam masala 1 tsp",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salt to taste",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Meat Curry",
+     "blocks": [
+      {
+       "t": "step",
+       "x": "Aprox 6-8 chicken things chopped into cubes or chicken breast or any red meat",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Note, fresh coriander & potatoes",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add all spices into an empty small to medium size mixing bowl:",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp Cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Safron",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Garam Masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tbsp Tomato Paste",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "*Slowly add vinegar to create masala. It’s hard to say but you need about -3  tsp of vinegar or slightly more depending on the amount of masala. You want the masala paste to be slightly thick but its important to ensure the spices become one*",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Next, Fry the following in an empty pot:",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add oil to the pan and fry 1 whole finely diced onions. Add 4-5 cloves of garlic",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add masala and fry with the onions and garlic for 1-2 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add Protein & chopped potatoes (potatoes are optional.  If you do add, chop them into about half inch cube or smaller.)",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Let cook on simmer for about 15-20 minutes or until potatoes are soft and chicken is cooked through",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add tablespoon of yoghurt to thicken curry",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add handful of fresh coriander. I personally like corriander so i tend to add more",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Chicken Curry",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 tsp Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Jeera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Garam Masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.2 tsp Safron",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1tsp Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 ½ tsp Biryani Masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "*Vinegar to create masala*",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Fry",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Onions",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Flakes Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Masala",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add Protein & potatoes",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Mince Curry",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Minced meat",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1–1½ tsp Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Tomato",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 pieces Garlic (crushed)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 piece Ginger (crushed)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp Jeera Meera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Green chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Corriander",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Mint",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Boil the mince till the pink colour is gone.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add onion finely chopped & tomato.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Boil till the onions & tomatoes are dissolved.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add balance of ingredients and cook for 5–7 minutes while adding water.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Garnish with Corriander.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Kebabs",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "Salt (to taste)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 lbs Mince Meat",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ tsp Ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp Kebab Masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Jeera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 Green chilies",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 Onion",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Fresh Corriander",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Jeera Meera Masala",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "12 tsp Pepper",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "8 tsp Jeera",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "8 tsp Safron",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 tsp Garam Masala",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Tandoori Chicken",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "6-8 Chicken thighs or legs. Aprox 3-4 chicken breasts",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add all chicken into a mixing bowl, then add the following ingredients:",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tablespoons vegetable oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon ground coriander",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon ground cumin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon ground turmeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon cayenne",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tablespoon garam masala",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tablespoon sweet (not hot) paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup plain yogurt (can sub greek yoghurt or buttermilk)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tablespoons lemon juice",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4-6 garlic cloves, minced",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tablespoons minced fresh ginger",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 teaspoon salt",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Grill on BBQ or bake in oven",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Tandoori Chicken (Spice Rub)",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "2 tsp Paprika",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tsp Chili",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Cummin",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp Tumeric",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ tsp Kosher Salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 tsp Garlic Paste",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Lemon",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Biryani",
+     "blocks": [],
+     "comingSoon": true
+    },
+    {
+     "title": "Meatball Curry",
+     "blocks": [],
+     "comingSoon": true
+    },
+    {
+     "title": "Nihari",
+     "blocks": [],
+     "comingSoon": true
+    }
+   ]
+  },
+  {
+   "name": "Other Favourites",
+   "icon": "🍲",
+   "recipes": [
+    {
+     "title": "Gravy",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "¼ cup Butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 Shallots",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cloves Garlic",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¼ cup Flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup Beer",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 cups Beef stock",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 tbsp Worcestershire",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Shepherds Pie",
+     "blocks": [],
+     "comingSoon": true
+    },
+    {
+     "title": "Risotto",
+     "blocks": [],
+     "comingSoon": true
+    }
+   ]
+  },
+  {
+   "name": "Desserts",
+   "icon": "🍰",
+   "recipes": [
+    {
+     "title": "Dry Cheese Cake",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 cup (8 oz) Cream Cheese",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup (8 oz) Butter/Margarine",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ cups sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp Almond Essence",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1½ tsp Baking Powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 cups flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 eggs",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Blend cheese, butter, sugar & almond essence.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix baking powder into the flour.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add eggs, then add the flour, and mix.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake at 325°F for 60 minutes.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Ryan’s Famous Chocolate Chip Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "⅔ cups Becel",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cups white sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cups brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 egg",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1.5 tsp vanilla extract",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 ¾  cups white flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ tsp baking soda",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chocolate chips to taste",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a bowl mix ⅔ cups Becel with the ½ cups brown and white sugar. Mix until light and airy. Then add both the egg and 1.5 tsp vanilla extract. Mix lightly until incorporated but do not over mix. Over beating the egg can cause the cookies to come out flat.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Add in flour to the same bowl and baking soda.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Mix wet ingredients with dry ingredients.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Place on cooking sheet using ice cream scoop to form cookies.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake in the oven at 350°F for 5–10 minutes, depending on the size of the cookies, or until the tops are golden. I use an ice cream scoop to form the cookies, which typically takes 8-10 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "For double chocolate chip cookies, substitute ½ cup of the flour with high-quality cocoa powder.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Important: A cookie tax must be paid to Sean. Failure to do so may result in cookies mysteriously disappearing. Both fully cooked and raw cookie dough are an acceptable form of payment",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Creme brulee",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "1 vanilla pod (can be substituted with 2 tsp vanilla essence in a pinch)",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "720 ml of whipping cream",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 egg yolks",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cups of sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅛ tsp salt",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Combine the whipping cream and vanilla in a pan, place over medium heat, and bring to a scald. Once it reaches a scald (just before boiling), remove from heat and let sit for 15 minutes to allow the vanilla to infuse into the cream. During this time, preheat the oven to 325°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a separate bowl, add 5 egg yolks and give them a light whisk, making sure to break all the yolks. Then add ½ cup sugar and ⅛ tsp salt. Whisk the mixture until fully combined. Using a sieve, slowly add the warm milk mixture to the eggs to avoid cooking them.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Place 6 ramekins on a baking tray and fill the tray with water until it reaches about one-third of the way up the sides of the ramekins. Bake for 10–20 minutes, or until the sides are set but the center still has a gentle wobble.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Remove from the oven, let cool, then cover each ramekin with plastic wrap. Refrigerate until ready to eat—these can be stored in the fridge for up to 2 weeks.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "When ready to serve, call Sean. He owns a blowtorch and is fully licensed to brulée the tops. Do not attempt without a supervising Sean. A Sean who yells “I’ll be there in a few mins” while playing video games also counts as adequate supervision.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Strawberry ShortCake",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Cake Batter Recipe"
+      },
+      {
+       "t": "ing",
+       "x": "2½ cups all purpose flour, spooned and leveled",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 teaspoons baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ teaspoon salt",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1¾ cups granulated sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ cup vegetable or canola oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 large eggs, room temperature",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2 large egg whites, room temperature",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "2½ teaspoons pure vanilla extract",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "½ teaspoon almond extract, optional, but highly recommended",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "⅔ cup sour cream",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup milk , preferably whole or 2%, room temperature",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Instructions"
+      },
+      {
+       "t": "step",
+       "x": "Preheat oven to 350°F.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "In a medium bowl, whisk 2 ½ cups flour, 3 tsp baking powder, and ½ tsp salt until combined. Set aside.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Using a stand mixer fitted with the paddle attachment (preferred) or a hand mixer, beat 1 ¾ sugar, ½ cups oil, 2 eggs + 2 egs whites, and 2 ½ vanilla extracts and ½ almond extract until combined. Add the ⅔ cups sour cream and beat until combined. Add half of the flour mixture, beating until just combined. While still beating, slowly add ¾ cup milk, then the remaining flour mixture. Scrape the sides and bottom of the bowl as needed. Be careful not to overmix it.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Line three 8-inch cake pans** with parchment paper and grease the pans. Evenly divide the batter between the three pans. Tap/gently drop the pans on the countertop a couple times to remove any air bubbles.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake for 18-22 minutes, until a toothpick inserted into the center comes out clean. If necessary, rotate the pans once during bake time to ensure even browning. Place the pans on a rack to cool completely.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Almond Cookies",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "3 eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "¾ cup oil",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "3 tsp baking powder",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "5 tsp espresso",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "4 cup flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 ½ cup almond flour",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 ½ tsp almond extract",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Preheat oven 350",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake for 5-10 minutes",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    },
+    {
+     "title": "Breton Brittle",
+     "blocks": [
+      {
+       "t": "ing",
+       "x": "28 Dare crackers",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup butter",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1 cup brown sugar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "1⅔ cup semi-sweet chocolate chips",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Overlap crackers in a foil-lined 9×13 inch pan so the bottom is covered (use 4 crackers across and 7 crackers lengthwise).",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Stir butter & brown sugar in a saucepan until it comes to a boil.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Pour carefully over the crackers.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Bake in a 400°F oven for 5 minutes.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Topping: scatter chocolate chips over the top. Let stand until soft, then spread to cover.",
+       "l": 0
+      },
+      {
+       "t": "step",
+       "x": "Cool and store in the refrigerator. Break into pieces.",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  },
+  {
+   "name": "Lunch Ideas",
+   "icon": "🥪",
+   "recipes": [
+    {
+     "title": "Lunch Ideas",
+     "blocks": [
+      {
+       "t": "sub",
+       "x": "Main"
+      },
+      {
+       "t": "ing",
+       "x": "Sandwiches",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Wraps",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Jamaican Patties",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Salad",
+       "l": 0
+      },
+      {
+       "t": "sub",
+       "x": "Healthy Snacks"
+      },
+      {
+       "t": "ing",
+       "x": "Nutri-Grain",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Muffins",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Veggies + humus",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Apple",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Bananas",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Oranges",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Peaches",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Raspberries",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Cashews",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Granola bars",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Balsamic vinegar",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Corn",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Beans",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chickpeas",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Boiled eggs",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Tuna",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Couscous",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Brussel Sprouts",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Crab",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Sweet peas",
+       "l": 0
+      },
+      {
+       "t": "ing",
+       "x": "Chinese broccoli",
+       "l": 0
+      }
+     ],
+     "comingSoon": false
+    }
+   ]
+  }
+ ]
+}
