@@ -120,6 +120,24 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
 .gfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--mute);font-size:14px;margin:6px 0 40px}
 .gfoot button{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--gold);background:var(--card);color:var(--ink);cursor:pointer}
 .gfoot button:hover{background:var(--gold);color:#2a1a1c}
+/* Family Recipes page */
+.btn{font:600 16px "Source Sans 3",sans-serif;min-height:48px;padding:10px 22px;border-radius:10px;border:2px solid var(--red);background:var(--red);color:var(--argent);cursor:pointer}
+.btn:hover{box-shadow:inset 0 -4px 0 var(--gold)}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.btn:disabled{opacity:.6;cursor:default}
+.btn.alt{background:var(--card);border-color:var(--gold);color:var(--ink)}
+.fform{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:16px;padding:clamp(18px,3vw,28px);margin-bottom:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;max-width:860px}
+.fform>*{grid-column:1/-1}.fform>.half{grid-column:auto}
+.fform h3{font-size:24px}.fform label{display:grid;gap:5px;font-weight:600}
+.fform label small{font-weight:400;color:var(--mute);font-size:14px}
+.fform input,.fform select,.fform textarea{width:100%;font:inherit;font-weight:400;padding:11px 13px;min-height:48px;border-radius:10px;border:1px solid var(--mute);background:var(--bg);color:var(--ink)}
+.fform textarea{resize:vertical}.fform :is(input,select,textarea):focus{outline:3px solid var(--gold);outline-offset:1px}
+.thumbs{display:flex;flex-wrap:wrap;gap:10px}.thumbs:empty{display:none}
+.thumbs button{position:relative;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;width:88px;height:88px;cursor:pointer;background:none}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs span{position:absolute;right:4px;top:4px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font:600 15px/24px sans-serif}
+.frow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.fmsg{margin:0;font-weight:600;color:var(--accent)}.fmsg:empty{display:none}
+.fok{border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 16%,var(--card));border-radius:12px;padding:14px 18px;margin:0 0 24px}
+@media(max-width:600px){.fform>.half{grid-column:1/-1}}
 footer{border-top:6px solid var(--red);background:var(--card);padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom));color:var(--mute);font-size:15px}
 footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(max-width:700px){.rb{grid-template-columns:minmax(0,1fr)}}
@@ -181,6 +199,9 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'section';
   let data = null;
+  // Family Recipes: the web address of the script in tools/family-recipes.gs. Empty hides the page.
+  const FAMILY_URL = '';
+  let family = [];
   // List-style pages (no recipes): label, home-tile preview and page subtitle
   const NOTES = {
     'Lunch Ideas': { lbl: 'Ideas & snacks', peek: 'Sandwiches, wraps, snacks', sub: 'Ideas & snacks for packed lunches' },
@@ -333,7 +354,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r, note)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
 
   const renderTabs = active => {
-    $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a><a class="tab" href="#ingredients" aria-current="${active === 'ingredients'}">🛒 Ingredients</a>` + data.sections.map(s => {
+    $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a><a class="tab" href="#ingredients" aria-current="${active === 'ingredients'}">🛒 Ingredients</a>${FAMILY_URL ? `<a class="tab" href="#family" aria-current="${active === 'family'}">👪 Family Recipes</a>` : ''}` + data.sections.map(s => {
       const id = slug(s.name), live = s.recipes.filter(r => !r.comingSoon).length;
       return `<a class="tab" href="#${id}" aria-current="${id === active}">${esc(s.icon)} ${esc(s.name)} <small>${isNote(s) ? '' : live}</small></a>`;
     }).join('');
@@ -376,6 +397,8 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       </section>
       <div class="shead"><h2>Browse the cookbook</h2><p>Pick a section to see its recipes</p></div>
       <div class="tiles">${tiles}</div>
+      ${FAMILY_URL ? `<div class="shead"><h2>From the family</h2><p>Found a new favourite, or dug up an old one?</p></div>
+      <div class="tiles"><a class="tile" href="#family"><span class="ti">👪</span><span class="tt"><b>Family Recipes</b><small>Add your own</small><em>Type a recipe in, or take a photo of the card</em></span></a></div>` : ''}
       <div class="shead"><h2>Grocery run</h2><p>The ingredients our recipes use most, by aisle</p></div>
       <div class="tiles"><a class="tile" href="#ingredients"><span class="ti">🛒</span><span class="tt"><b>Ingredients</b><small>${staples().length} staples by aisle</small><em>${esc(staples().slice().sort((a, b) => b.recipes.length - a.recipes.length).slice(0, 4).map(s => s.name).join(' · '))}</em></span></a></div>
       ${noteTiles ? `<div class="shead"><h2>Meal planning notes</h2><p>Go-to lists for lunches, busy nights and the holidays</p></div><div class="tiles">${noteTiles}</div>` : ''}
@@ -388,6 +411,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const showSection = () => {
     const id = location.hash.slice(1);
     if (id === 'ingredients') return showIngredients();
+    if (id === 'family' && FAMILY_URL) return showFamily();
     const s = data.sections.find(x => slug(x.name) === id);
     if (!s) return showHome();
     renderTabs(slug(s.name));
@@ -409,10 +433,194 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       `<div class="gfoot"><button type="button" id="gclear">Clear checks</button><span>Counted from every recipe in the cookbook, so the list updates as recipes are added.</span></div>`;
   };
 
+  // ---- Family Recipes ----
+  const store = {
+    get: k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } },
+    set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} }
+  };
+  const CODE_KEY = 'castelino-family-code', NAME_KEY = 'castelino-family-name', DRAFT_KEY = 'castelino-family-draft';
+  const FIELDS = ['title', 'section', 'ingredients', 'steps', 'note'];
+  const MAX_PHOTOS = 4;
+  let photos = [], familyState = 'idle', formOpen = false, sending = false, thanks = '', sendId = '';
+  const newId = () => Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+
+  // Plain-text body: keeps this a simple request, which the script can answer from any site
+  const callFamily = async payload => {
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 90000);
+    try {
+      const res = await fetch(FAMILY_URL, { method: 'POST', body: JSON.stringify(payload), signal: ctl.signal });
+      return await res.json();
+    } finally { clearTimeout(timer); }
+  };
+
+  const lines = (text, strip) => text.split(/\r?\n/).map(x => x.trim().replace(strip, '')).filter(Boolean);
+  const toRecipe = f => ({
+    title: f.title, comingSoon: false, from: f.name,
+    blocks: [
+      ...lines(f.ingredients, /^[-•*]\s+/).map(x => ({ t: 'ing', x, l: 0 })),
+      ...lines(f.steps, /^(\d{1,2}[.)]|[-•*])\s+/).map(x => ({ t: 'step', x, l: 0 })),
+      ...(f.note ? [{ t: 'note', x: f.note }] : []),
+      ...(f.photos ? [{ t: 'note', x: f.photos === 1 ? 'A photo was sent with this recipe. It still needs to be typed up.' : `${f.photos} photos were sent with this recipe. They still need to be typed up.` }] : []),
+      { t: 'note', x: `Added by ${f.name}${f.section ? ` for ${f.section}` : ''}` }
+    ]
+  });
+  const setFamily = list => { family = list.map(toRecipe); familyState = 'ready'; };
+
+  const drawFamilyList = () => {
+    const box = $('#flist');
+    if (!box) return;
+    box.innerHTML = familyState === 'ready'
+      ? (family.length ? `<p class="hint">Tap a recipe to open it.</p><div class="grid">${family.map(r => card(r, '', false)).join('')}</div>` : '<p class="empty">No family recipes waiting right now. Be the first to add one.</p>')
+      : familyState === 'loading' ? '<p class="empty">Getting the family’s recipes…</p>'
+      : familyState === 'error' ? '<p class="empty">The family’s recipes couldn’t load. Check your connection and refresh the page.</p>'
+      : '<p class="empty">Enter the family code once on this device to see what everyone has added.<br><br><button type="button" class="btn alt" id="fcode">Enter family code</button></p>';
+  };
+  const loadFamily = async () => {
+    const code = store.get(CODE_KEY);
+    if (!FAMILY_URL || !code || familyState === 'loading') return;
+    if (familyState !== 'ready') familyState = 'loading';
+    drawFamilyList();
+    try {
+      const res = await callFamily({ action: 'list', code });
+      if (res.ok) setFamily(res.recipes);
+      else if (res.error === 'code') { store.set(CODE_KEY, ''); familyState = 'idle'; }
+      else throw 0;
+    } catch (e) { if (familyState !== 'ready') familyState = 'error'; }
+    drawFamilyList();
+  };
+
+  const drawPhotos = () => {
+    const box = $('#fthumbs');
+    if (box) box.innerHTML = photos.map((p, i) => `<button type="button" data-photo="${i}" aria-label="Remove photo ${i + 1}"><img src="data:image/jpeg;base64,${p}" alt=""><span aria-hidden="true">×</span></button>`).join('');
+  };
+  // Shrink phone photos so they send quickly, keeping handwriting readable
+  const shrink = file => new Promise((ok, no) => {
+    const url = URL.createObjectURL(file), img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 1800 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      ok(c.toDataURL('image/jpeg', .82).split(',')[1]);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); no(new Error('unreadable')); };
+    img.src = url;
+  });
+
+  const formHtml = () => {
+    let d = {};
+    try { d = JSON.parse(store.get(DRAFT_KEY) || '{}'); } catch (e) {}
+    const v = k => esc(d[k] || '');
+    const opts = data.sections.filter(s => !isNote(s)).map(s => `<option${d.section === s.name ? ' selected' : ''}>${esc(s.name)}</option>`).join('');
+    return `<form class="fform" id="fform" novalidate>
+      <h3>Add a recipe</h3>
+      <label class="half">Your name<input name="name" maxlength="60" autocomplete="given-name" value="${esc(store.get(NAME_KEY))}"></label>
+      ${store.get(CODE_KEY) ? '' : '<label class="half">Family code<input name="code" autocomplete="off" autocapitalize="none" maxlength="60"></label>'}
+      <label class="half">Recipe name<input name="title" maxlength="120" value="${v('title')}"></label>
+      <label class="half">Section<select name="section"><option value="">Not sure</option>${opts}</select></label>
+      <label>Photos of the recipe <small>Have it on a card or in a book? Up to ${MAX_PHOTOS} photos, and you can skip the typing.</small><input type="file" id="fphotos" accept="image/*" multiple></label>
+      <div class="thumbs" id="fthumbs"></div>
+      <label>Ingredients <small>One per line</small><textarea name="ingredients" rows="6" maxlength="8000">${v('ingredients')}</textarea></label>
+      <label>Steps <small>One per line</small><textarea name="steps" rows="6" maxlength="8000">${v('steps')}</textarea></label>
+      <label>Story or notes <small>Optional: whose recipe it was, or a tip</small><textarea name="note" rows="2" maxlength="2000">${v('note')}</textarea></label>
+      <p class="fmsg" id="fmsg" role="alert"></p>
+      <div class="frow"><button class="btn" id="fsend"${sending ? ' disabled' : ''}>${sending ? 'Sending…' : 'Add to the cookbook'}</button><button type="button" class="btn alt" id="fcancel">Close</button></div>
+    </form>`;
+  };
+  const showFamily = () => {
+    renderTabs('family');
+    $('#main').innerHTML = `<div class="shead"><h2>👪 Family Recipes</h2><p>New finds and old favourites, added by the family</p></div>
+      ${thanks ? `<p class="fok" role="status">${esc(thanks)}</p>` : ''}
+      ${formOpen ? formHtml() : '<p><button type="button" class="btn" id="fopen">Add a recipe</button></p>'}
+      <div id="flist"></div>`;
+    drawPhotos();
+    drawFamilyList();
+  };
+
+  const sendRecipe = async form => {
+    const val = k => form.elements[k] ? form.elements[k].value.trim() : '';
+    const say = (msg, field) => { const m = $('#fmsg'); if (m) m.textContent = msg; if (field && form.elements[field]) form.elements[field].focus(); };
+    if (sending) return;
+    const code = store.get(CODE_KEY) || val('code');
+    if (!val('name')) return say('Add your name so everyone knows who it’s from.', 'name');
+    if (!code) return say('Enter the family code. Ask Ryan if you don’t have it.', 'code');
+    if (!val('title')) return say('Give the recipe a name.', 'title');
+    if (!val('ingredients') && !val('steps') && !photos.length) return say('Add the ingredients, the steps or a photo.', 'ingredients');
+    sending = true; say('');
+    const btn = $('#fsend'); btn.disabled = true; btn.textContent = 'Sending…';
+    sendId = sendId || newId();
+    let msg = '', field;
+    try {
+      const payload = { action: 'add', code, id: sendId, name: val('name'), photos };
+      FIELDS.forEach(k => { payload[k] = val(k); });
+      const res = await callFamily(payload);
+      if (res.ok) {
+        store.set(CODE_KEY, code); store.set(NAME_KEY, payload.name); store.set(DRAFT_KEY, '');
+        setFamily(res.recipes);
+        photos = []; sendId = ''; formOpen = false;
+        thanks = `Thank you, ${payload.name}! “${payload.title}” is in the family’s recipes.`;
+      } else if (res.error === 'code') {
+        msg = 'That family code didn’t work. Check it with Ryan and try again.'; field = 'code';
+        store.set(CODE_KEY, '');
+      } else msg = res.error === 'photos' ? 'Those photos are too large. Try fewer of them.' : 'Something went wrong, so the recipe wasn’t added. Please try again.';
+    } catch (e) { msg = 'The recipe didn’t send. Check your connection and try again. What you typed is saved on this device.'; }
+    sending = false;
+    if (location.hash !== '#family' || $('#q').value.trim().length >= 2) return;
+    showFamily();
+    if (msg) { const m = $('#fmsg'), f = field && $('#fform').elements[field]; m.textContent = msg; if (f) f.focus(); }
+    else window.scrollTo({ top: $('.tabs').offsetTop, behavior: 'smooth' });
+  };
+
+  $('#main').addEventListener('click', e => {
+    const id = e.target.id, thumb = e.target.closest('[data-photo]');
+    if (id === 'fopen' || id === 'fcode') {
+      formOpen = true; thanks = '';
+      if (id === 'fcode') {
+        // Only looking: ask for the code alone
+        $('#flist').innerHTML = '<form class="fform" id="fcodeform"><label>Family code<input name="code" autocomplete="off" autocapitalize="none" maxlength="60" required></label><div class="frow"><button class="btn">Show the recipes</button></div><p class="fmsg" role="alert"></p></form>';
+        formOpen = !!$('#fform');
+        $('#fcodeform').elements.code.focus();
+      } else { showFamily(); $('#fform').elements[store.get(NAME_KEY) ? 'title' : 'name'].focus(); }
+    }
+    if (id === 'fcancel') { formOpen = false; showFamily(); }
+    if (thumb && !sending) { photos.splice(+thumb.dataset.photo, 1); drawPhotos(); }
+  });
+  $('#main').addEventListener('input', e => {
+    const form = e.target.closest('#fform');
+    if (!form || !e.target.name) return;
+    if (e.target.name === 'name') store.set(NAME_KEY, e.target.value.trim());
+    if (FIELDS.includes(e.target.name)) store.set(DRAFT_KEY, JSON.stringify(Object.fromEntries(FIELDS.map(k => [k, form.elements[k].value]))));
+  });
+  $('#main').addEventListener('change', async e => {
+    if (e.target.id !== 'fphotos') return;
+    const files = [...e.target.files], room = MAX_PHOTOS - photos.length;
+    e.target.value = '';
+    let msg = files.length > room ? `Only ${MAX_PHOTOS} photos fit, so the extra ones were left out.` : '';
+    for (const f of files.slice(0, room)) {
+      try { photos.push(await shrink(f)); } catch (err) { msg = 'One of those photos couldn’t be opened. Try a screenshot of it instead.'; }
+      drawPhotos();
+    }
+    if ($('#fmsg')) $('#fmsg').textContent = msg;
+  });
+  $('#main').addEventListener('submit', async e => {
+    e.preventDefault();
+    if (e.target.id === 'fform') return sendRecipe(e.target);
+    if (e.target.id !== 'fcodeform') return;
+    const form = e.target, code = form.elements.code.value.trim(), say = m => { form.querySelector('.fmsg').textContent = m; };
+    say('Checking…');
+    try {
+      const res = await callFamily({ action: 'list', code });
+      if (res.ok) { store.set(CODE_KEY, code); setFamily(res.recipes); if (location.hash === '#family') showFamily(); }
+      else say(res.error === 'code' ? 'That family code didn’t work. Check it with Ryan and try again.' : 'Something went wrong. Please try again.');
+    } catch (err) { say('Couldn’t check the code. Check your connection and try again.'); }
+  });
+
   const showSearch = q => {
     renderTabs('');
     const ql = q.toLowerCase();
-    const groups = data.sections.map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
+    const groups = data.sections.concat(family.length ? [{ name: 'Family Recipes', icon: '👪', recipes: family }] : []).map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
     const total = groups.reduce((a, g) => a + g.hits.length, 0);
     $('#main').innerHTML = `<div class="shead"><h2>Results for “${esc(q)}”</h2><p>${total} recipe${total === 1 ? '' : 's'}</p></div>` +
       (total ? groups.map(g => `<section class="rgroup"><h2>${esc(g.s.icon)} ${esc(g.s.name)}</h2><div class="grid">${g.hits.map(r => card(r, q, total <= 2, isNote(g.s))).join('')}</div></section>`).join('')
@@ -441,6 +649,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     const dt = new Date(d.updated + 'T12:00:00');
     $('#upd').textContent = 'Last updated ' + dt.toLocaleDateString('en-CA', {year: 'numeric', month: 'long', day: 'numeric'}) + ' from the family Google Doc.';
     route();
+    loadFamily();
   }).catch(() => { $('#main').innerHTML = '<p class="empty">The cookbook couldn’t load. Check your connection and refresh the page.</p>'; });
 }
 </script>
