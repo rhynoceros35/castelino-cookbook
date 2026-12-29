@@ -134,6 +134,12 @@ mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;bor
 .thumbs button{position:relative;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;width:88px;height:88px;cursor:pointer;background:none}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .thumbs span{position:absolute;right:4px;top:4px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font:600 15px/24px sans-serif}
+.pbtn{position:relative;display:inline-flex!important;align-items:center;justify-self:start;cursor:pointer}
+.pbtn input{position:absolute;inset:0;opacity:0;cursor:pointer;min-height:0}.pbtn:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.fintro{margin:0;color:var(--mute)}
+.ptext{white-space:pre-line;overflow-wrap:anywhere;margin:16px 0 0}
+.plink{display:inline-block;margin:16px 0 0;font-weight:600;color:var(--accent);overflow-wrap:anywhere;padding:8px 0}
+.pshots{display:grid;gap:12px;margin-top:16px}.pshots img{display:block;width:100%;max-width:760px;border-radius:10px;border:1px solid var(--rule)}.pshots p{margin:0;color:var(--mute)}
 .frow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .fmsg{margin:0;font-weight:600;color:var(--accent)}.fmsg:empty{display:none}
 .fok{border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 16%,var(--card));border-radius:12px;padding:14px 18px;margin:0 0 24px}
@@ -328,7 +334,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     const parts = [];
     if (i) parts.push(i + (i === 1 ? ' ingredient' : ' ingredients'));
     if (s) parts.push(s + (s === 1 ? ' step' : ' steps'));
-    return parts.join(' · ') || 'Notes';
+    return parts.join(' · ') || (r.from ? 'From ' + r.from : 'Notes');
   };
 
   const body = (r, q) => {
@@ -342,7 +348,10 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
           : `<li><span>${++n}</span><div>${hl(b.x, q)}</div></li>`;
       } else {
         close();
-        html += b.t === 'sub' ? `<p class="sub">${hl(b.x, q)}</p>` : `<p class="note">${hl(b.x, q)}</p>`;
+        if (b.t === 'text') html += `<p class="ptext">${hl(b.x, q)}</p>`;
+        else if (b.t === 'link') html += `<a class="plink" href="${esc(b.x)}" target="_blank" rel="noopener noreferrer">Open the recipe on ${esc(b.site)} ↗</a>`;
+        else if (b.t === 'photos') html += `<div class="pshots">${Array.from({ length: b.n }, (_, i) => `<div data-shot="${esc(b.id)}" data-n="${i}"><p>Loading photo…</p></div>`).join('')}</div>`;
+        else html += b.t === 'sub' ? `<p class="sub">${hl(b.x, q)}</p>` : `<p class="note">${hl(b.x, q)}</p>`;
       }
     }
     close();
@@ -398,7 +407,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       <div class="shead"><h2>Browse the cookbook</h2><p>Pick a section to see its recipes</p></div>
       <div class="tiles">${tiles}</div>
       ${FAMILY_URL ? `<div class="shead"><h2>From the family</h2><p>Found a new favourite, or dug up an old one?</p></div>
-      <div class="tiles"><a class="tile" href="#family"><span class="ti">👪</span><span class="tt"><b>Family Recipes</b><small>Add your own</small><em>Type a recipe in, or take a photo of the card</em></span></a></div>` : ''}
+      <div class="tiles"><a class="tile" href="#family"><span class="ti">👪</span><span class="tt"><b>Family Recipes</b><small>Add your own</small><em>Add a photo, a link or pasted text</em></span></a></div>` : ''}
       <div class="shead"><h2>Grocery run</h2><p>The ingredients our recipes use most, by aisle</p></div>
       <div class="tiles"><a class="tile" href="#ingredients"><span class="ti">🛒</span><span class="tt"><b>Ingredients</b><small>${staples().length} staples by aisle</small><em>${esc(staples().slice().sort((a, b) => b.recipes.length - a.recipes.length).slice(0, 4).map(s => s.name).join(' · '))}</em></span></a></div>
       ${noteTiles ? `<div class="shead"><h2>Meal planning notes</h2><p>Go-to lists for lunches, busy nights and the holidays</p></div><div class="tiles">${noteTiles}</div>` : ''}
@@ -439,7 +448,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} }
   };
   const CODE_KEY = 'castelino-family-code', NAME_KEY = 'castelino-family-name', DRAFT_KEY = 'castelino-family-draft';
-  const FIELDS = ['title', 'section', 'ingredients', 'steps', 'note'];
+  const FIELDS = ['title', 'section', 'link', 'text'];
   const MAX_PHOTOS = 4;
   let photos = [], familyState = 'idle', formOpen = false, sending = false, thanks = '', sendId = '';
   const newId = () => Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
@@ -453,17 +462,43 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     } finally { clearTimeout(timer); }
   };
 
-  const lines = (text, strip) => text.split(/\r?\n/).map(x => x.trim().replace(strip, '')).filter(Boolean);
-  const toRecipe = f => ({
-    title: f.title, comingSoon: false, from: f.name,
-    blocks: [
-      ...lines(f.ingredients, /^[-•*]\s+/).map(x => ({ t: 'ing', x, l: 0 })),
-      ...lines(f.steps, /^(\d{1,2}[.)]|[-•*])\s+/).map(x => ({ t: 'step', x, l: 0 })),
-      ...(f.note ? [{ t: 'note', x: f.note }] : []),
-      ...(f.photos ? [{ t: 'note', x: f.photos === 1 ? 'A photo was sent with this recipe. It still needs to be typed up.' : `${f.photos} photos were sent with this recipe. They still need to be typed up.` }] : []),
-      { t: 'note', x: `Added by ${f.name}${f.section ? ` for ${f.section}` : ''}` }
-    ]
+  // Finds the web address in what was pasted: phones often share "Title https://…"
+  const findLink = text => {
+    const raw = (text.match(/https?:\/\/\S+/i) || [/^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(text) ? 'https://' + text : ''])[0];
+    try { const u = new URL(raw); return /^https?:$/.test(u.protocol) ? u.href : ''; } catch (e) { return ''; }
+  };
+  const toRecipe = f => {
+    const link = findLink(f.link || '');
+    return {
+      title: f.title, comingSoon: false, from: f.name,
+      blocks: [
+        ...(link ? [{ t: 'link', x: link, site: new URL(link).hostname.replace(/^(www|m)\./, '') }] : []),
+        ...(f.photos ? [{ t: 'photos', x: '', id: f.id, n: f.photos }] : []),
+        ...(f.text ? [{ t: 'text', x: f.text }] : []),
+        { t: 'note', x: `Added by ${f.name}${f.section ? ` for ${f.section}` : ''}` }
+      ]
+    };
+  };
+  // Photos are fetched only when a recipe is opened, then kept until the page closes
+  const shots = new Map();
+  const loadShots = card => card.querySelectorAll('[data-shot]:not([data-busy])').forEach(async box => {
+    box.dataset.busy = '1';
+    const key = box.dataset.shot + '/' + box.dataset.n;
+    try {
+      if (!shots.has(key)) {
+        const res = await callFamily({ action: 'photo', code: store.get(CODE_KEY), id: box.dataset.shot, n: +box.dataset.n });
+        if (!res.ok) throw 0;
+        shots.set(key, res.photo);
+      }
+      const img = new Image();
+      img.alt = 'Photo of the recipe'; img.src = 'data:image/jpeg;base64,' + shots.get(key);
+      box.replaceChildren(img);
+    } catch (e) {
+      box.firstElementChild.textContent = 'This photo couldn’t load. Close the recipe and open it again to retry.';
+      delete box.dataset.busy;
+    }
   });
+  $('#main').addEventListener('toggle', e => { if (e.target.open) loadShots(e.target); }, true);
   const setFamily = list => { family = list.map(toRecipe); familyState = 'ready'; };
 
   const drawFamilyList = () => {
@@ -520,11 +555,11 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       ${store.get(CODE_KEY) ? '' : '<label class="half">Family code<input name="code" autocomplete="off" autocapitalize="none" maxlength="60"></label>'}
       <label class="half">Recipe name<input name="title" maxlength="120" value="${v('title')}"></label>
       <label class="half">Section<select name="section"><option value="">Not sure</option>${opts}</select></label>
-      <label>Photos of the recipe <small>Have it on a card or in a book? Up to ${MAX_PHOTOS} photos, and you can skip the typing.</small><input type="file" id="fphotos" accept="image/*" multiple></label>
+      <p class="fintro">Add the recipe whichever way is easiest: photos, a link or pasted text.</p>
+      <label class="btn alt pbtn">📷 Add photos<input type="file" id="fphotos" accept="image/*" multiple></label>
       <div class="thumbs" id="fthumbs"></div>
-      <label>Ingredients <small>One per line</small><textarea name="ingredients" rows="6" maxlength="8000">${v('ingredients')}</textarea></label>
-      <label>Steps <small>One per line</small><textarea name="steps" rows="6" maxlength="8000">${v('steps')}</textarea></label>
-      <label>Story or notes <small>Optional: whose recipe it was, or a tip</small><textarea name="note" rows="2" maxlength="2000">${v('note')}</textarea></label>
+      <label>Link <small>A website or YouTube video</small><input name="link" inputmode="url" autocapitalize="none" autocomplete="off" maxlength="1000" value="${v('link')}"></label>
+      <label>Recipe text <small>Paste or type it here</small><textarea name="text" rows="7" maxlength="20000">${v('text')}</textarea></label>
       <p class="fmsg" id="fmsg" role="alert"></p>
       <div class="frow"><button class="btn" id="fsend"${sending ? ' disabled' : ''}>${sending ? 'Sending…' : 'Add to the cookbook'}</button><button type="button" class="btn alt" id="fcancel">Close</button></div>
     </form>`;
@@ -547,7 +582,8 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     if (!val('name')) return say('Add your name so everyone knows who it’s from.', 'name');
     if (!code) return say('Enter the family code. Ask Ryan if you don’t have it.', 'code');
     if (!val('title')) return say('Give the recipe a name.', 'title');
-    if (!val('ingredients') && !val('steps') && !photos.length) return say('Add the ingredients, the steps or a photo.', 'ingredients');
+    if (!val('link') && !val('text') && !photos.length) return say('Add a photo, a link or the recipe text.', 'link');
+    if (val('link') && !findLink(val('link'))) return say('That link doesn’t look right. Copy the whole web address and paste it again.', 'link');
     sending = true; say('');
     const btn = $('#fsend'); btn.disabled = true; btn.textContent = 'Sending…';
     sendId = sendId || newId();
@@ -555,6 +591,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     try {
       const payload = { action: 'add', code, id: sendId, name: val('name'), photos };
       FIELDS.forEach(k => { payload[k] = val(k); });
+      payload.link = findLink(payload.link);
       const res = await callFamily(payload);
       if (res.ok) {
         store.set(CODE_KEY, code); store.set(NAME_KEY, payload.name); store.set(DRAFT_KEY, '');

@@ -5,8 +5,8 @@
 // Before deploying, put a family code between the quotes. Share it only with family.
 const FAMILY_CODE = '';
 
-const LIMITS = { name: 60, title: 120, section: 60, text: 8000, note: 2000, photos: 4, photoChars: 4000000 };
-const HEADERS = ['Added', 'Status', 'From', 'Recipe', 'Section', 'Ingredients', 'Steps', 'Story or notes', 'Photos', 'Id'];
+const LIMITS = { name: 60, title: 120, section: 60, text: 20000, link: 1000, photos: 4, photoChars: 4000000 };
+const HEADERS = ['Added', 'Status', 'From', 'Recipe', 'Section', 'Link', 'Recipe text', 'Photos', 'Id'];
 
 // Run this once from the editor. It asks for permission and creates the sheet and folder.
 function setup() {
@@ -35,6 +35,7 @@ function doPost(e) {
     const req = JSON.parse(e.postData.contents);
     out = !codeOk_(req.code) ? { ok: false, error: 'code' }
       : req.action === 'add' ? add_(req)
+      : req.action === 'photo' ? photo_(req)
       : { ok: true, recipes: list_() };
   } catch (err) {
     console.error(err);
@@ -58,11 +59,11 @@ function add_(req) {
   const text = (v, max) => String(v || '').trim().slice(0, max);
   const r = {
     id: text(req.id, 60), name: text(req.name, LIMITS.name), title: text(req.title, LIMITS.title),
-    section: text(req.section, LIMITS.section), ingredients: text(req.ingredients, LIMITS.text),
-    steps: text(req.steps, LIMITS.text), note: text(req.note, LIMITS.note)
+    section: text(req.section, LIMITS.section), link: text(req.link, LIMITS.link), text: text(req.text, LIMITS.text)
   };
   const photos = Array.isArray(req.photos) ? req.photos : [];
-  if (!r.id || !r.name || !r.title || !(r.ingredients || r.steps || photos.length)) return { ok: false, error: 'missing' };
+  if (!r.id || !r.name || !r.title || !(r.link || r.text || photos.length)) return { ok: false, error: 'missing' };
+  if (r.link && !/^https?:\/\//i.test(r.link)) return { ok: false, error: 'link' };
   if (photos.length > LIMITS.photos || photos.some(p => typeof p !== 'string' || p.length > LIMITS.photoChars)) return { ok: false, error: 'photos' };
 
   const lock = LockService.getScriptLock();
@@ -70,11 +71,11 @@ function add_(req) {
   try {
     const sheet = store_();
     // A phone that lost its signal may send the same recipe twice.
-    if (rows_(sheet).some(row => plain_(row[9]) === r.id)) return { ok: true, recipes: list_() };
+    if (rows_(sheet).some(row => plain_(row[8]) === r.id)) return { ok: true, recipes: list_() };
     const folder = photos.length ? DriveApp.getFolderById(PropertiesService.getScriptProperties().getProperty('FOLDER_ID')) : null;
     const links = photos.map((p, i) => folder.createFile(
       Utilities.newBlob(Utilities.base64Decode(p), 'image/jpeg', r.title + ' ' + (i + 1) + '.jpg')).getUrl());
-    sheet.appendRow([new Date(), 'New', r.name, r.title, r.section, r.ingredients, r.steps, r.note, links.join('\n'), r.id]
+    sheet.appendRow([new Date(), 'New', r.name, r.title, r.section, r.link, r.text, links.join('\n'), r.id]
       .map(v => typeof v === 'string' && /^[=+\-@']/.test(v) ? "'" + v : v)); // never let typed text run as a formula
     SpreadsheetApp.flush();
     return { ok: true, recipes: list_() };
@@ -90,11 +91,21 @@ function rows_(sheet) {
 
 function plain_(v) { return String(v == null ? '' : v); }
 
+function photoLinks_(row) { return plain_(row[7]).split('\n').filter(Boolean); }
+
+// Sends one photo to the app. The Drive folder itself stays private.
+function photo_(req) {
+  const row = rows_(store_()).find(r => plain_(r[8]) === String(req.id) && plain_(r[1]).trim().toLowerCase() === 'new');
+  const link = row && photoLinks_(row)[Number(req.n)];
+  const fileId = link && (link.match(/[-\w]{25,}/) || [])[0];
+  if (!fileId) return { ok: false, error: 'missing' };
+  return { ok: true, photo: Utilities.base64Encode(DriveApp.getFileById(fileId).getBlob().getBytes()) };
+}
+
 // The app shows rows whose Status is "New". Change the status to anything else to take one off the page.
 function list_() {
   return rows_(store_()).filter(row => plain_(row[1]).trim().toLowerCase() === 'new').reverse().map(row => ({
-    added: row[0] instanceof Date ? row[0].toISOString() : '',
-    name: plain_(row[2]), title: plain_(row[3]), section: plain_(row[4]), ingredients: plain_(row[5]),
-    steps: plain_(row[6]), note: plain_(row[7]), photos: plain_(row[8]).split('\n').filter(Boolean).length
+    id: plain_(row[8]), name: plain_(row[2]), title: plain_(row[3]), section: plain_(row[4]),
+    link: plain_(row[5]), text: plain_(row[6]), photos: photoLinks_(row).length
   }));
 }
