@@ -334,7 +334,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     const parts = [];
     if (i) parts.push(i + (i === 1 ? ' ingredient' : ' ingredients'));
     if (s) parts.push(s + (s === 1 ? ' step' : ' steps'));
-    return parts.join(' · ') || (r.from ? 'From ' + r.from : 'Notes');
+    return parts.join(' · ') || (r.from ? 'From ' + esc(r.from) : 'Notes');
   };
 
   const body = (r, q) => {
@@ -358,9 +358,9 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     return `<div class="rb one"><div class="col">${html}</div></div>`;
   };
 
-  const card = (r, q, open, note) => r.comingSoon
+  const card = (r, q, open, note, showSection) => r.comingSoon
     ? `<div class="rc soon"><div class="sm"><h3>${hl(r.title, q)}<span class="meta">Recipe coming soon</span></h3><span class="tag">Coming soon</span></div></div>`
-    : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r, note)}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
+    : `<details class="rc"${open ? ' open' : ''}><summary><h3>${hl(r.title, q)}<span class="meta">${counts(r, note)}${showSection ? ' · In ' + esc(r.section) : ''}</span></h3><span class="chev" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></summary>${body(r, q)}</details>`;
 
   const renderTabs = active => {
     $('#tabs').innerHTML = `<a class="tab home" href="#home" aria-current="${active === 'home'}">🏠 Home</a><a class="tab" href="#ingredients" aria-current="${active === 'ingredients'}">🛒 Ingredients</a>${FAMILY_URL ? `<a class="tab" href="#family" aria-current="${active === 'family'}">👪 Family Recipes</a>` : ''}` + data.sections.map(s => {
@@ -447,7 +447,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     get: k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } },
     set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} }
   };
-  const CODE_KEY = 'castelino-family-code', NAME_KEY = 'castelino-family-name', DRAFT_KEY = 'castelino-family-draft';
+  const CODE_KEY = 'castelino-family-code', NAME_KEY = 'castelino-family-name', DRAFT_KEY = 'castelino-family-draft', LIST_KEY = 'castelino-family-list';
   const FIELDS = ['title', 'section', 'link', 'text'];
   const MAX_PHOTOS = 4;
   let photos = [], familyState = 'idle', formOpen = false, sending = false, thanks = '', sendId = '';
@@ -470,12 +470,11 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const toRecipe = f => {
     const link = findLink(f.link || '');
     return {
-      title: f.title, comingSoon: false, from: f.name,
+      title: f.title, comingSoon: false, from: f.name, section: f.section, id: f.id,
       blocks: [
         ...(link ? [{ t: 'link', x: link, site: new URL(link).hostname.replace(/^(www|m)\./, '') }] : []),
         ...(f.photos ? [{ t: 'photos', x: '', id: f.id, n: f.photos }] : []),
-        ...(f.text ? [{ t: 'text', x: f.text }] : []),
-        { t: 'note', x: `Added by ${f.name}${f.section ? ` for ${f.section}` : ''}` }
+        ...(f.text ? [{ t: 'text', x: f.text }] : [])
       ]
     };
   };
@@ -499,13 +498,79 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
     }
   });
   $('#main').addEventListener('toggle', e => { if (e.target.open) loadShots(e.target); }, true);
-  const setFamily = list => { family = list.map(toRecipe); familyState = 'ready'; };
+  // When nobody picked a section: the first match on the recipe's name wins, then on its
+  // text, then the section whose recipe names share the most words with it.
+  const GUESS = [
+    ['Other Favourites', /\bsoup\b|chowder|shepherd/],
+    ['Mains & Protein', /(pot|meat|chicken|steak|turkey|fish) pie/],
+    ['Appetizers', /(crab|fish|salmon) cakes?/],
+    ['Indian', /curr(y|ies)|masala|tandoori|biryani|\b(dahl|dhal|dal|daal)\b|paneer|samosa|naan|\broti\b|chutney|vindaloo|korma|tikka|nihari|kebab|pakora|palau|pulao|butter chicken|raita|sorpotel|xacuti|garam|\bindian\b|\bgoan?\b|pickle/],
+    ['Mexican', /taco|burrito|quesadilla|guacamole|salsa|enchilada|fajita|nacho|tortilla|churro|chili con carne|mexican|carnitas|elote/],
+    ['Baked Goods', /muffin|scone|\bbread\b|\bloaf\b(?!.*meat)|focaccia|bagel|biscuit|croissant|dinner rolls|cornbread|sourdough/],
+    ['Breakfast', /pancake|waffle|cr[eê]pe|omelet|granola|french toast|breakfast|oatmeal(?!.*(cookie|square|bar))|frittata|smoothie|strata|scrambled|eggs benedict|shakshuka|overnight oats/],
+    ['Desserts', /cookie|cake|brownie|\bpies?\b|fudge|pudding|ice cream|cheesecake|brul[eé]e|tiramisu|crumble|cobbler|\btarts?\b|dessert|chocolate|mousse|squares|candy|donut|doughnut|truffles|custard|gelato|trifle|macaron|meringue/],
+    ['Pasta', /pasta|spaghetti|lasagn|penne|fettuc|alfredo|carbonara|linguin|rigatoni|gnocchi|ravioli|macaroni|mac (and|&|n) cheese|bolognese|pesto|vodka sauce|orzo|tortellini|cacio/],
+    ['Asian', /stir[ -]?fry|pad thai|ramen|noodle|sushi|teriyaki|korean|katsu|poke bowl|fried rice|dumpling|gyoza|\bpho\b|bao\b|spring rolls?|kimchi|bulgogi|bibimbap|general tso|chinese|japanese|\bthai\b|vietnamese|satay|miso|lo mein|chow mein|orange chicken|wonton/],
+    ['Appetizers', /\bdips?\b|appetizer|bruschetta|skewers?|canap|tartare?\b|\bbrie\b|camembert|charcuterie|crostini|deviled|mussels?|muscles|oysters?\b|clams?\b|calamari|crab cakes?|stuffed mushrooms?|hummus|sliders?|ceviche|shrimp cocktail|escargot|finger food|bites\b/],
+    ['Other Favourites', /soup|salad|gravy|risotto|shepherd|chowder|stew|casserole|side dish|mashed|coleslaw|vegetables?|cauliflower|broccoli|dressing|potato(es)?/],
+    ['Mains & Protein', /steak|chicken|beef|pork|lamb|salmon|\bfish\b|shrimp|turkey|burger|ribs|roast|brisket|\bham\b|duck|veal|sausage|meatball|meatloaf|wings|tuna|\bcod\b|halibut|tofu|lobster|bbq|barbecue|marinade/]
+  ];
+  const baseTitles = new Map();   // section name -> the cookbook's own recipes, before family ones are added
+  const plainText = t => t.toLowerCase().replace(/[’‘]/g, "'");
+  const pickSection = r => {
+    const names = data.sections.filter(s => !isNote(s)).map(s => s.name);
+    if (names.includes(r.section)) return r.section;
+    const match = text => (GUESS.find(([name, rx]) => names.includes(name) && rx.test(text)) || [])[0];
+    const words = t => new Set(plainText(t).match(/[a-zà-ÿ]{4,}/g) || []);
+    const mine = words(r.title);
+    let best = '', top = 0;
+    names.forEach(n => {
+      const score = Math.max(0, ...baseTitles.get(n).map(x => [...words(x.title)].filter(w => mine.has(w)).length));
+      if (score > top) { top = score; best = n; }
+    });
+    const link = (r.blocks.find(b => b.t === 'link') || { x: '' }).x.replace(/[-_/+]|%20/g, ' ');
+    const text = r.blocks.filter(b => b.t === 'text').map(b => b.x).join(' ');
+    return match(plainText(r.title)) || best || match(plainText(link)) || match(plainText(text)) ||
+      (names.includes('Other Favourites') ? 'Other Favourites' : names[names.length - 1]);
+  };
+  const drawStats = () => {
+    const secs = data.sections.filter(s => !isNote(s)), all = secs.flatMap(s => s.recipes), done = all.filter(live).length;
+    $('#stats').innerHTML = `<span><b>${done}</b>recipes</span><span><b>${secs.length}</b>sections</span><span><b>${all.length - done}</b>coming soon</span>`;
+  };
+  // Family recipes sit in their section, after the cookbook's own. The last list is kept on
+  // the device so they show at once, and offline. Returns true when something changed.
+  let familyJson = '';
+  const setFamily = list => {
+    familyState = 'ready';
+    const json = JSON.stringify(list);
+    if (json === familyJson) return false;
+    familyJson = json;
+    store.set(LIST_KEY, list.length ? json : '');
+    family = list.map(toRecipe);
+    family.forEach(r => { r.section = pickSection(r); r.blocks.push({ t: 'note', x: `Added by ${r.from}` }); });
+    data.sections.forEach(s => { s.recipes = baseTitles.get(s.name).concat(family.filter(r => r.section === s.name)); });
+    drawStats();
+    return true;
+  };
+  const startFamily = () => {
+    data.sections.forEach(s => baseTitles.set(s.name, s.recipes));
+    drawStats();
+    if (FAMILY_URL && store.get(CODE_KEY)) { try { setFamily(JSON.parse(store.get(LIST_KEY) || '[]')); } catch (e) {} familyState = 'idle'; }
+  };
+  // Redraw the page after new recipes arrive, keeping the cards someone has open
+  const refresh = () => {
+    if ($('#q').value.trim().length < 2 && location.hash === '#family') { renderTabs('family'); drawFamilyList(); return; }
+    const open = [...document.querySelectorAll('#main .grid details')].map(d => d.open), y = scrollY;
+    route();
+    document.querySelectorAll('#main .grid details').forEach((d, i) => { if (open[i]) d.open = true; });
+    window.scrollTo(0, y);
+  };
 
   const drawFamilyList = () => {
     const box = $('#flist');
     if (!box) return;
-    box.innerHTML = familyState === 'ready'
-      ? (family.length ? `<p class="hint">Tap a recipe to open it.</p><div class="grid">${family.map(r => card(r, '', false)).join('')}</div>` : '<p class="empty">No family recipes waiting right now. Be the first to add one.</p>')
+    box.innerHTML = familyState === 'ready' || family.length
+      ? (family.length ? `<p class="hint">Tap a recipe to open it.</p><div class="grid">${family.map(r => card(r, '', false, false, true)).join('')}</div>` : '<p class="empty">No family recipes waiting right now. Be the first to add one.</p>')
       : familyState === 'loading' ? '<p class="empty">Getting the family’s recipes…</p>'
       : familyState === 'error' ? '<p class="empty">The family’s recipes couldn’t load. Check your connection and refresh the page.</p>'
       : '<p class="empty">Enter the family code once on this device to see what everyone has added.<br><br><button type="button" class="btn alt" id="fcode">Enter family code</button></p>';
@@ -513,14 +578,14 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const loadFamily = async () => {
     const code = store.get(CODE_KEY);
     if (!FAMILY_URL || !code || familyState === 'loading') return;
-    if (familyState !== 'ready') familyState = 'loading';
+    familyState = 'loading';
     drawFamilyList();
     try {
       const res = await callFamily({ action: 'list', code });
-      if (res.ok) setFamily(res.recipes);
-      else if (res.error === 'code') { store.set(CODE_KEY, ''); familyState = 'idle'; }
+      if (res.ok) { if (setFamily(res.recipes)) return refresh(); }
+      else if (res.error === 'code') { store.set(CODE_KEY, ''); setFamily([]); familyState = 'idle'; return refresh(); }
       else throw 0;
-    } catch (e) { if (familyState !== 'ready') familyState = 'error'; }
+    } catch (e) { if (familyState !== 'ready') familyState = family.length ? 'ready' : 'error'; }
     drawFamilyList();
   };
 
@@ -554,7 +619,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       <label class="half">Your name<input name="name" maxlength="60" autocomplete="given-name" value="${esc(store.get(NAME_KEY))}"></label>
       ${store.get(CODE_KEY) ? '' : '<label class="half">Family code<input name="code" autocomplete="off" autocapitalize="none" maxlength="60"></label>'}
       <label class="half">Recipe name<input name="title" maxlength="120" value="${v('title')}"></label>
-      <label class="half">Section<select name="section"><option value="">Not sure</option>${opts}</select></label>
+      <label class="half">Section<select name="section"><option value="">Not sure? We’ll choose</option>${opts}</select></label>
       <p class="fintro">Add the recipe whichever way is easiest: photos, a link or pasted text.</p>
       <label class="btn alt pbtn">📷 Add photos<input type="file" id="fphotos" accept="image/*" multiple></label>
       <div class="thumbs" id="fthumbs"></div>
@@ -596,8 +661,9 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
       if (res.ok) {
         store.set(CODE_KEY, code); store.set(NAME_KEY, payload.name); store.set(DRAFT_KEY, '');
         setFamily(res.recipes);
+        const sentId = sendId;
         photos = []; sendId = ''; formOpen = false;
-        thanks = `Thank you, ${payload.name}! “${payload.title}” is in the family’s recipes.`;
+        thanks = `Thank you, ${payload.name}! “${payload.title}” is now in ${(family.find(r => r.id === sentId) || { section: 'the cookbook' }).section}.`;
       } else if (res.error === 'code') {
         msg = 'That family code didn’t work. Check it with Ryan and try again.'; field = 'code';
         store.set(CODE_KEY, '');
@@ -657,7 +723,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
   const showSearch = q => {
     renderTabs('');
     const ql = q.toLowerCase();
-    const groups = data.sections.concat(family.length ? [{ name: 'Family Recipes', icon: '👪', recipes: family }] : []).map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
+    const groups = data.sections.map(s => ({ s, hits: s.recipes.filter(r => !r.comingSoon && (r.title.toLowerCase().includes(ql) || r.blocks.some(b => b.x.toLowerCase().includes(ql)))) })).filter(g => g.hits.length);
     const total = groups.reduce((a, g) => a + g.hits.length, 0);
     $('#main').innerHTML = `<div class="shead"><h2>Results for “${esc(q)}”</h2><p>${total} recipe${total === 1 ? '' : 's'}</p></div>` +
       (total ? groups.map(g => `<section class="rgroup"><h2>${esc(g.s.icon)} ${esc(g.s.name)}</h2><div class="grid">${g.hits.map(r => card(r, q, total <= 2, isNote(g.s))).join('')}</div></section>`).join('')
@@ -681,8 +747,7 @@ footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24
 
   fetch('recipes.json', {cache: 'no-store'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
     data = d;
-    const secs = d.sections.filter(s => !isNote(s)), all = secs.flatMap(s => s.recipes), live = all.filter(r => !r.comingSoon).length;
-    $('#stats').innerHTML = `<span><b>${live}</b>recipes</span><span><b>${secs.length}</b>sections</span><span><b>${all.length - live}</b>coming soon</span>`;
+    startFamily();
     const dt = new Date(d.updated + 'T12:00:00');
     $('#upd').textContent = 'Last updated ' + dt.toLocaleDateString('en-CA', {year: 'numeric', month: 'long', day: 'numeric'}) + ' from the family Google Doc.';
     route();
