@@ -1,7 +1,7 @@
 // Castelino Family Cookbook — offline support.
 // Page and recipes: network first (always fresh when online), cached copy when offline.
-const CACHE = 'castelino-cookbook-v1';
-const SHELL = ['./', 'index.html', 'recipes.json', 'manifest.webmanifest',
+const CACHE = 'castelino-cookbook-v2';
+const SHELL = ['./', 'index.html', 'dishes.js?v=1', 'recipes.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
 self.addEventListener('install', e => {
